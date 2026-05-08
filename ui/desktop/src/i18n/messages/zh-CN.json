@@ -1,0 +1,4748 @@
+{
+  "alertBox.autoCompactAt": {
+    "defaultMessage": "自动压缩阈值"
+  },
+  "alertBox.compactNow": {
+    "defaultMessage": "立即压缩"
+  },
+  "alertBox.failedToSaveThreshold": {
+    "defaultMessage": "保存阈值失败：{error}"
+  },
+  "announcementModal.gotIt": {
+    "defaultMessage": "知道了！"
+  },
+  "appLayout.closeNavigation": {
+    "defaultMessage": "关闭导航"
+  },
+  "appLayout.openNavigation": {
+    "defaultMessage": "打开导航"
+  },
+  "appsView.customApp": {
+    "defaultMessage": "自定义应用"
+  },
+  "appsView.description": {
+    "defaultMessage": "来自你的 MCP 服务器以及 Goose 自身构建的应用。你可以在聊天中让它创建新应用，它们会显示在这里。"
+  },
+  "appsView.errorLoading": {
+    "defaultMessage": "加载应用出错：{error}"
+  },
+  "appsView.importApp": {
+    "defaultMessage": "导入应用"
+  },
+  "appsView.launch": {
+    "defaultMessage": "启动"
+  },
+  "appsView.loading": {
+    "defaultMessage": "正在加载应用..."
+  },
+  "appsView.noAppsDescription": {
+    "defaultMessage": "打开一个聊天并告诉 Goose 你想要什么应用，它可以为你构建并显示在这里。或者如果有人分享了应用，你也可以使用上方按钮导入。"
+  },
+  "appsView.noAppsTitle": {
+    "defaultMessage": "暂无可用应用"
+  },
+  "appsView.retry": {
+    "defaultMessage": "重试"
+  },
+  "appsView.title": {
+    "defaultMessage": "应用"
+  },
+  "backButton.back": {
+    "defaultMessage": "返回"
+  },
+  "baseChat.failedToLoadSession": {
+    "defaultMessage": "加载会话失败"
+  },
+  "baseChat.goHome": {
+    "defaultMessage": "返回首页"
+  },
+  "baseChat.noSession": {
+    "defaultMessage": "没有会话"
+  },
+  "baseChat.recipeCreatedMessage": {
+    "defaultMessage": "“{title}” 已保存并可使用。"
+  },
+  "baseChat.recipeCreatedTitle": {
+    "defaultMessage": "配方创建成功！"
+  },
+  "bottomMenuExtensionSelection.extensionToggleError": {
+    "defaultMessage": "扩展开关错误"
+  },
+  "bottomMenuExtensionSelection.extensionUpdated": {
+    "defaultMessage": "扩展已更新"
+  },
+  "bottomMenuExtensionSelection.extensionWillBeDisabled": {
+    "defaultMessage": "{name} 将在新聊天中被禁用"
+  },
+  "bottomMenuExtensionSelection.extensionWillBeEnabled": {
+    "defaultMessage": "{name} 将在新聊天中被启用"
+  },
+  "bottomMenuExtensionSelection.extensionsForNewChats": {
+    "defaultMessage": "新聊天使用的扩展"
+  },
+  "bottomMenuExtensionSelection.extensionsForThisSession": {
+    "defaultMessage": "当前聊天会话使用的扩展"
+  },
+  "bottomMenuExtensionSelection.manageExtensions": {
+    "defaultMessage": "管理扩展"
+  },
+  "bottomMenuExtensionSelection.noActiveSession": {
+    "defaultMessage": "未找到活动会话。请先开始一个聊天会话。"
+  },
+  "bottomMenuExtensionSelection.noExtensionsAvailable": {
+    "defaultMessage": "没有可用扩展"
+  },
+  "bottomMenuExtensionSelection.noExtensionsFound": {
+    "defaultMessage": "未找到扩展"
+  },
+  "bottomMenuExtensionSelection.searchExtensions": {
+    "defaultMessage": "搜索扩展..."
+  },
+  "bottomMenuModeSelection.autoFallback": {
+    "defaultMessage": "自动"
+  },
+  "bottomMenuModeSelection.automaticModeDescription": {
+    "defaultMessage": "自动模式选择"
+  },
+  "bottomMenuModeSelection.currentModeTitle": {
+    "defaultMessage": "当前模式：{label} - {description}"
+  },
+  "cardButtons.configure": {
+    "defaultMessage": "配置"
+  },
+  "cardButtons.launch": {
+    "defaultMessage": "启动"
+  },
+  "chat.notification.taskComplete.body": {
+    "defaultMessage": "点击这里让 Goose 回到前台。"
+  },
+  "chat.notification.taskComplete.title": {
+    "defaultMessage": "Goose 已完成任务。"
+  },
+  "chatInput.contextWindow": {
+    "defaultMessage": "上下文窗口"
+  },
+  "chatInput.createRecipeFromSession": {
+    "defaultMessage": "从会话创建配方"
+  },
+  "chatInput.dictationError": {
+    "defaultMessage": "语音输入错误"
+  },
+  "chatInput.failedToReadImage": {
+    "defaultMessage": "读取图片文件失败"
+  },
+  "chatInput.processingDroppedFiles": {
+    "defaultMessage": "正在处理拖拽的文件..."
+  },
+  "chatInput.recording": {
+    "defaultMessage": "录音中..."
+  },
+  "chatInput.removeFile": {
+    "defaultMessage": "移除文件"
+  },
+  "chatInput.removeImage": {
+    "defaultMessage": "移除图片"
+  },
+  "chatInput.restartingSession": {
+    "defaultMessage": "正在重新启动会话..."
+  },
+  "chatInput.send": {
+    "defaultMessage": "发送"
+  },
+  "chatInput.tooManyTools": {
+    "defaultMessage": "工具过多可能会降低性能。当前工具数：{toolCount}（建议：{recommended}）"
+  },
+  "chatInput.transcribing": {
+    "defaultMessage": "转录中..."
+  },
+  "chatInput.typeMessage": {
+    "defaultMessage": "输入要发送的消息"
+  },
+  "chatInput.unknownType": {
+    "defaultMessage": "未知类型"
+  },
+  "chatInput.viewEditRecipe": {
+    "defaultMessage": "查看/编辑配方"
+  },
+  "chatInput.viewExtensions": {
+    "defaultMessage": "查看扩展"
+  },
+  "chatInput.waitingForImages": {
+    "defaultMessage": "等待图片保存中..."
+  },
+  "chatSessionsDropdown.newChat": {
+    "defaultMessage": "新建聊天"
+  },
+  "chatSessionsDropdown.showAll": {
+    "defaultMessage": "显示全部"
+  },
+  "chatSettings.modeDescription": {
+    "defaultMessage": "配置 Goose 与工具和扩展交互的方式"
+  },
+  "chatSettings.modeTitle": {
+    "defaultMessage": "模式"
+  },
+  "chatSettings.responseStylesDescription": {
+    "defaultMessage": "选择 Goose 应如何组织和呈现回复"
+  },
+  "chatSettings.responseStylesTitle": {
+    "defaultMessage": "回复风格"
+  },
+  "condensedRenderer.newChat": {
+    "defaultMessage": "新建聊天"
+  },
+  "configSettings.configReset": {
+    "defaultMessage": "配置已重置"
+  },
+  "configSettings.configResetMsg": {
+    "defaultMessage": "所有更改都已还原"
+  },
+  "configSettings.configUpdated": {
+    "defaultMessage": "配置已更新"
+  },
+  "configSettings.configUpdatedMsg": {
+    "defaultMessage": "已成功保存“{name}”"
+  },
+  "configSettings.configurationEditor": {
+    "defaultMessage": "配置编辑器"
+  },
+  "configSettings.description": {
+    "defaultMessage": "编辑你的 Goose 配置设置"
+  },
+  "configSettings.descriptionWithProvider": {
+    "defaultMessage": "编辑你的 Goose 配置设置（{provider} 的当前设置）"
+  },
+  "configSettings.done": {
+    "defaultMessage": "完成"
+  },
+  "configSettings.editConfiguration": {
+    "defaultMessage": "编辑配置"
+  },
+  "configSettings.enterValue": {
+    "defaultMessage": "输入 {name}"
+  },
+  "configSettings.noSettings": {
+    "defaultMessage": "未找到配置项。"
+  },
+  "configSettings.resetChanges": {
+    "defaultMessage": "重置更改"
+  },
+  "configSettings.saveFailed": {
+    "defaultMessage": "保存失败"
+  },
+  "configSettings.saveFailedMsg": {
+    "defaultMessage": "保存“{name}”失败"
+  },
+  "configSettings.saving": {
+    "defaultMessage": "保存中..."
+  },
+  "configSettings.title": {
+    "defaultMessage": "配置"
+  },
+  "configureApproveMode.cancel": {
+    "defaultMessage": "取消"
+  },
+  "configureApproveMode.description": {
+    "defaultMessage": "审批请求可以应用到所有工具请求，也可以根据操作类型决定哪些动作需要审批"
+  },
+  "configureApproveMode.manualApproval": {
+    "defaultMessage": "手动审批"
+  },
+  "configureApproveMode.manualApprovalDescription": {
+    "defaultMessage": "所有工具、扩展和文件修改都需要人工审批"
+  },
+  "configureApproveMode.save": {
+    "defaultMessage": "保存"
+  },
+  "configureApproveMode.saving": {
+    "defaultMessage": "保存中..."
+  },
+  "configureApproveMode.smartApproval": {
+    "defaultMessage": "智能审批"
+  },
+  "configureApproveMode.smartApprovalDescription": {
+    "defaultMessage": "根据风险级别智能判断哪些操作需要审批"
+  },
+  "configureApproveMode.title": {
+    "defaultMessage": "配置审批模式"
+  },
+  "confirmationModal.defaultCancel": {
+    "defaultMessage": "否"
+  },
+  "confirmationModal.defaultConfirm": {
+    "defaultMessage": "是"
+  },
+  "confirmationModal.processing": {
+    "defaultMessage": "处理中..."
+  },
+  "conversationLimitsDropdown.conversationLimits": {
+    "defaultMessage": "会话限制"
+  },
+  "conversationLimitsDropdown.maxTurns": {
+    "defaultMessage": "最大轮次"
+  },
+  "conversationLimitsDropdown.maxTurnsDescription": {
+    "defaultMessage": "在 Goose 请求用户输入前，允许代理执行的最大轮次"
+  },
+  "costTracker.costUnavailable": {
+    "defaultMessage": "{model} 的成本数据不可用（输入 {inputTokens} tokens，输出 {outputTokens} tokens）"
+  },
+  "costTracker.inputOutputTooltip": {
+    "defaultMessage": "输入：{inputTokens} tokens（{inputCost}）｜输出：{outputTokens} tokens（{outputCost}）"
+  },
+  "costTracker.pricingUnavailable": {
+    "defaultMessage": "{model} 的定价数据不可用"
+  },
+  "costTracker.sessionCostBreakdown": {
+    "defaultMessage": "会话成本明细："
+  },
+  "costTracker.totalSessionCost": {
+    "defaultMessage": "会话总成本：{cost}"
+  },
+  "createEditRecipe.clickToGenerateDeeplink": {
+    "defaultMessage": "点击生成深链接"
+  },
+  "createEditRecipe.close": {
+    "defaultMessage": "关闭"
+  },
+  "createEditRecipe.copied": {
+    "defaultMessage": "已复制！"
+  },
+  "createEditRecipe.copy": {
+    "defaultMessage": "复制"
+  },
+  "createEditRecipe.copyLinkDescription": {
+    "defaultMessage": "复制此链接以分享给他人，或直接粘贴到 Chrome 中打开"
+  },
+  "createEditRecipe.createRecipeTitle": {
+    "defaultMessage": "创建配方"
+  },
+  "createEditRecipe.createSubtitle": {
+    "defaultMessage": "创建一个新配方，以定义可复用聊天会话中的代理行为和能力。"
+  },
+  "createEditRecipe.editSubtitle": {
+    "defaultMessage": "你可以编辑下面的配方，以修改新会话中的代理行为。"
+  },
+  "createEditRecipe.generatingDeeplink": {
+    "defaultMessage": "正在生成深链接..."
+  },
+  "createEditRecipe.learnMore": {
+    "defaultMessage": "了解更多"
+  },
+  "createEditRecipe.recipeSavedAndLaunchedMsg": {
+    "defaultMessage": "配方已成功保存并启动"
+  },
+  "createEditRecipe.recipeSavedMsg": {
+    "defaultMessage": "配方已成功保存"
+  },
+  "createEditRecipe.saveAndRunFailed": {
+    "defaultMessage": "保存并运行失败"
+  },
+  "createEditRecipe.saveAndRunFailedMsg": {
+    "defaultMessage": "保存并运行配方失败：{error}"
+  },
+  "createEditRecipe.saveAndRunRecipe": {
+    "defaultMessage": "保存并运行配方"
+  },
+  "createEditRecipe.saveFailed": {
+    "defaultMessage": "保存失败"
+  },
+  "createEditRecipe.saveFailedMsg": {
+    "defaultMessage": "保存配方失败：{error}"
+  },
+  "createEditRecipe.saveRecipe": {
+    "defaultMessage": "保存配方"
+  },
+  "createEditRecipe.saving": {
+    "defaultMessage": "保存中..."
+  },
+  "createEditRecipe.validationFailed": {
+    "defaultMessage": "校验失败"
+  },
+  "createEditRecipe.validationMsg": {
+    "defaultMessage": "请填写所有必填字段，并确保 JSON Schema 有效。"
+  },
+  "createEditRecipe.viewEditRecipeTitle": {
+    "defaultMessage": "查看/编辑配方"
+  },
+  "createRecipeFromSession.analyzingTitle": {
+    "defaultMessage": "正在分析你的对话"
+  },
+  "createRecipeFromSession.cancel": {
+    "defaultMessage": "取消"
+  },
+  "createRecipeFromSession.createAndRunRecipe": {
+    "defaultMessage": "创建并运行配方"
+  },
+  "createRecipeFromSession.createRecipe": {
+    "defaultMessage": "创建 配方"
+  },
+  "createRecipeFromSession.creating": {
+    "defaultMessage": "创建中..."
+  },
+  "createRecipeFromSession.extractingInsights": {
+    "defaultMessage": "正在从聊天中提取关键信息"
+  },
+  "createRecipeFromSession.failedToCreateDefaultMsg": {
+    "defaultMessage": "创建配方时发生未知错误，请重试。"
+  },
+  "createRecipeFromSession.failedToCreateTitle": {
+    "defaultMessage": "创建配方失败"
+  },
+  "createRecipeFromSession.stageComplete": {
+    "defaultMessage": "完成！"
+  },
+  "createRecipeFromSession.stageExtracting": {
+    "defaultMessage": "正在提取主要主题..."
+  },
+  "createRecipeFromSession.stageFinalizing": {
+    "defaultMessage": "正在完善细节..."
+  },
+  "createRecipeFromSession.stageGenerating": {
+    "defaultMessage": "正在生成配方结构..."
+  },
+  "createRecipeFromSession.stageIdentifying": {
+    "defaultMessage": "正在识别关键模式..."
+  },
+  "createRecipeFromSession.stageReading": {
+    "defaultMessage": "正在读取你的对话..."
+  },
+  "createRecipeFromSession.subtitle": {
+    "defaultMessage": "根据你当前的对话创建一个可复用配方。"
+  },
+  "createRecipeFromSession.title": {
+    "defaultMessage": "从会话创建配方"
+  },
+  "createSubRecipeInline.cancel": {
+    "defaultMessage": "取消"
+  },
+  "createSubRecipeInline.closeModal": {
+    "defaultMessage": "关闭创建子配方弹窗"
+  },
+  "createSubRecipeInline.createAndAdd": {
+    "defaultMessage": "创建并添加子配方"
+  },
+  "createSubRecipeInline.createdSuccess": {
+    "defaultMessage": "子配方创建成功"
+  },
+  "createSubRecipeInline.creating": {
+    "defaultMessage": "创建中..."
+  },
+  "createSubRecipeInline.duplicateName": {
+    "defaultMessage": "名称重复"
+  },
+  "createSubRecipeInline.duplicateNameMsg": {
+    "defaultMessage": "名为“{name}”的子配方已存在。请使用唯一名称。"
+  },
+  "createSubRecipeInline.instructionsLabel": {
+    "defaultMessage": "指令"
+  },
+  "createSubRecipeInline.instructionsPlaceholder": {
+    "defaultMessage": "当调用此子配方时提供给 AI 的指令..."
+  },
+  "createSubRecipeInline.nameHint": {
+    "defaultMessage": "用于生成工具名的唯一标识符"
+  },
+  "createSubRecipeInline.nameLabel": {
+    "defaultMessage": "名称"
+  },
+  "createSubRecipeInline.namePlaceholder": {
+    "defaultMessage": "例如：security_scan"
+  },
+  "createSubRecipeInline.preconfiguredValues": {
+    "defaultMessage": "预设值"
+  },
+  "createSubRecipeInline.preconfiguredValuesHint": {
+    "defaultMessage": "始终传递给子配方的可选参数值"
+  },
+  "createSubRecipeInline.recipeDescriptionLabel": {
+    "defaultMessage": "配方描述"
+  },
+  "createSubRecipeInline.recipeDescriptionPlaceholder": {
+    "defaultMessage": "说明执行该配方时会做什么"
+  },
+  "createSubRecipeInline.recipeTitleLabel": {
+    "defaultMessage": "配方标题"
+  },
+  "createSubRecipeInline.recipeTitlePlaceholder": {
+    "defaultMessage": "例如：安全分析工具"
+  },
+  "createSubRecipeInline.saveFailed": {
+    "defaultMessage": "保存失败"
+  },
+  "createSubRecipeInline.saveFailedMsg": {
+    "defaultMessage": "保存子配方失败：{error}"
+  },
+  "createSubRecipeInline.sequentialHint": {
+    "defaultMessage": "（强制多个实例顺序执行）"
+  },
+  "createSubRecipeInline.sequentialLabel": {
+    "defaultMessage": "重复调用时顺序执行"
+  },
+  "createSubRecipeInline.subtitle": {
+    "defaultMessage": "创建一个简单配方，在主配方中作为可调用工具使用"
+  },
+  "createSubRecipeInline.title": {
+    "defaultMessage": "创建新子配方"
+  },
+  "createSubRecipeInline.toolDescriptionLabel": {
+    "defaultMessage": "工具描述"
+  },
+  "createSubRecipeInline.toolDescriptionPlaceholder": {
+    "defaultMessage": "作为工具调用时显示的可选描述"
+  },
+  "createSubRecipeInline.validationFailed": {
+    "defaultMessage": "校验失败"
+  },
+  "createSubRecipeInline.validationMsg": {
+    "defaultMessage": "名称、标题、配方描述和指令均为必填项。"
+  },
+  "creditsExhaustedNotification.addCredits": {
+    "defaultMessage": "充值额度"
+  },
+  "creditsExhaustedNotification.insufficientCredits": {
+    "defaultMessage": "额度不足"
+  },
+  "cronPicker.april": {
+    "defaultMessage": "四月"
+  },
+  "cronPicker.at": {
+    "defaultMessage": "在"
+  },
+  "cronPicker.atMinute": {
+    "defaultMessage": "在第几分钟"
+  },
+  "cronPicker.atSecond": {
+    "defaultMessage": "在第几秒"
+  },
+  "cronPicker.august": {
+    "defaultMessage": "八月"
+  },
+  "cronPicker.day": {
+    "defaultMessage": "日"
+  },
+  "cronPicker.december": {
+    "defaultMessage": "十二月"
+  },
+  "cronPicker.every": {
+    "defaultMessage": "每"
+  },
+  "cronPicker.february": {
+    "defaultMessage": "二月"
+  },
+  "cronPicker.friday": {
+    "defaultMessage": "星期五"
+  },
+  "cronPicker.hour": {
+    "defaultMessage": "小时"
+  },
+  "cronPicker.inMonth": {
+    "defaultMessage": "在"
+  },
+  "cronPicker.january": {
+    "defaultMessage": "一月"
+  },
+  "cronPicker.july": {
+    "defaultMessage": "七月"
+  },
+  "cronPicker.june": {
+    "defaultMessage": "六月"
+  },
+  "cronPicker.march": {
+    "defaultMessage": "三月"
+  },
+  "cronPicker.may": {
+    "defaultMessage": "五月"
+  },
+  "cronPicker.minute": {
+    "defaultMessage": "分钟"
+  },
+  "cronPicker.monday": {
+    "defaultMessage": "星期一"
+  },
+  "cronPicker.month": {
+    "defaultMessage": "月"
+  },
+  "cronPicker.november": {
+    "defaultMessage": "十一月"
+  },
+  "cronPicker.october": {
+    "defaultMessage": "十月"
+  },
+  "cronPicker.on": {
+    "defaultMessage": "于"
+  },
+  "cronPicker.onDay": {
+    "defaultMessage": "在第几天"
+  },
+  "cronPicker.saturday": {
+    "defaultMessage": "星期六"
+  },
+  "cronPicker.september": {
+    "defaultMessage": "九月"
+  },
+  "cronPicker.sunday": {
+    "defaultMessage": "星期日"
+  },
+  "cronPicker.thursday": {
+    "defaultMessage": "星期四"
+  },
+  "cronPicker.tuesday": {
+    "defaultMessage": "星期二"
+  },
+  "cronPicker.wednesday": {
+    "defaultMessage": "星期三"
+  },
+  "cronPicker.week": {
+    "defaultMessage": "周"
+  },
+  "cronPicker.year": {
+    "defaultMessage": "年"
+  },
+  "customProviderForm.add": {
+    "defaultMessage": "添加"
+  },
+  "customProviderForm.anthropicCompatible": {
+    "defaultMessage": "兼容 Anthropic"
+  },
+  "customProviderForm.apiBasePath": {
+    "defaultMessage": "API 基础路径（可选）"
+  },
+  "customProviderForm.apiBasePathHint": {
+    "defaultMessage": "覆盖默认 API 路径。留空则使用提供商默认路径。"
+  },
+  "customProviderForm.apiBasePathPlaceholder": {
+    "defaultMessage": "例如：v1/chat/completions 或 project_id/v1"
+  },
+  "customProviderForm.apiKey": {
+    "defaultMessage": "API 密钥"
+  },
+  "customProviderForm.apiKeyPlaceholderExisting": {
+    "defaultMessage": "留空则保留现有密钥"
+  },
+  "customProviderForm.apiKeyPlaceholderNew": {
+    "defaultMessage": "你的 API 密钥"
+  },
+  "customProviderForm.apiKeyRequired": {
+    "defaultMessage": "API 密钥为必填项"
+  },
+  "customProviderForm.apiUrl": {
+    "defaultMessage": "API 地址"
+  },
+  "customProviderForm.apiUrlPlaceholder": {
+    "defaultMessage": "https://api.example.com"
+  },
+  "customProviderForm.apiUrlRequired": {
+    "defaultMessage": "API 地址为必填项"
+  },
+  "customProviderForm.attachments": {
+    "defaultMessage": "附件"
+  },
+  "customProviderForm.authHint": {
+    "defaultMessage": "像 Ollama 这样的本地 LLM 通常不需要 API 密钥。"
+  },
+  "customProviderForm.authentication": {
+    "defaultMessage": "认证"
+  },
+  "customProviderForm.availableModels": {
+    "defaultMessage": "可用模型（逗号分隔）"
+  },
+  "customProviderForm.back": {
+    "defaultMessage": "← 返回"
+  },
+  "customProviderForm.cancel": {
+    "defaultMessage": "取消"
+  },
+  "customProviderForm.cannotDeleteActive": {
+    "defaultMessage": "当前正在使用该提供商，无法删除。请先切换到其他模型。"
+  },
+  "customProviderForm.chooseSetup": {
+    "defaultMessage": "选择你想要的提供商配置方式。"
+  },
+  "customProviderForm.clear": {
+    "defaultMessage": "清除"
+  },
+  "customProviderForm.configureManually": {
+    "defaultMessage": "手动配置"
+  },
+  "customProviderForm.configureManuallyDesc": {
+    "defaultMessage": "自行输入所有提供商详情"
+  },
+  "customProviderForm.confirmDelete": {
+    "defaultMessage": "确认删除"
+  },
+  "customProviderForm.createProvider": {
+    "defaultMessage": "创建提供商"
+  },
+  "customProviderForm.customHeaders": {
+    "defaultMessage": "自定义请求头"
+  },
+  "customProviderForm.customHeadersHint": {
+    "defaultMessage": "为发送到提供商的请求添加自定义 HTTP 请求头。填写名称和值后，点击“+”按钮添加。"
+  },
+  "customProviderForm.deleteConfirmation": {
+    "defaultMessage": "确定要删除这个自定义提供商吗？这会永久删除该提供商及其存储的 API 密钥，并且无法撤销。"
+  },
+  "customProviderForm.deleteProvider": {
+    "defaultMessage": "删除提供商"
+  },
+  "customProviderForm.displayName": {
+    "defaultMessage": "显示名称"
+  },
+  "customProviderForm.displayNamePlaceholder": {
+    "defaultMessage": "你的提供商名称"
+  },
+  "customProviderForm.displayNameRequired": {
+    "defaultMessage": "显示名称为必填项"
+  },
+  "customProviderForm.docs": {
+    "defaultMessage": "文档"
+  },
+  "customProviderForm.headerBothRequired": {
+    "defaultMessage": "必须同时填写请求头名称和值"
+  },
+  "customProviderForm.headerDuplicate": {
+    "defaultMessage": "已存在同名请求头"
+  },
+  "customProviderForm.headerNamePlaceholder": {
+    "defaultMessage": "请求头名称"
+  },
+  "customProviderForm.headerNoSpaces": {
+    "defaultMessage": "请求头名称不能包含空格"
+  },
+  "customProviderForm.modelsPlaceholder": {
+    "defaultMessage": "model-a, model-b, model-c"
+  },
+  "customProviderForm.modelsRequired": {
+    "defaultMessage": "至少需要一个模型"
+  },
+  "customProviderForm.ollamaCompatible": {
+    "defaultMessage": "兼容 Ollama"
+  },
+  "customProviderForm.openaiCompatible": {
+    "defaultMessage": "兼容 OpenAI"
+  },
+  "customProviderForm.providerType": {
+    "defaultMessage": "提供商类型"
+  },
+  "customProviderForm.reasoning": {
+    "defaultMessage": "推理"
+  },
+  "customProviderForm.requiresApiKey": {
+    "defaultMessage": "该提供商需要 API 密钥"
+  },
+  "customProviderForm.startFromTemplate": {
+    "defaultMessage": "从提供商模板开始"
+  },
+  "customProviderForm.startFromTemplateDesc": {
+    "defaultMessage": "选择一个已知提供商，我们会自动填充配置"
+  },
+  "customProviderForm.submitError": {
+    "defaultMessage": "保存提供商失败。请检查配置后重试。"
+  },
+  "customProviderForm.supportsStreaming": {
+    "defaultMessage": "提供商支持流式响应"
+  },
+  "customProviderForm.toolCalling": {
+    "defaultMessage": "工具调用"
+  },
+  "customProviderForm.updateProvider": {
+    "defaultMessage": "更新提供商"
+  },
+  "customProviderForm.usingTemplate": {
+    "defaultMessage": "正在使用模板：{name}"
+  },
+  "customProviderForm.valuePlaceholder": {
+    "defaultMessage": "值"
+  },
+  "defaultCardButtons.configureSettings": {
+    "defaultMessage": "配置 {name} 设置"
+  },
+  "defaultCardButtons.deleteSettings": {
+    "defaultMessage": "删除 {name} 设置"
+  },
+  "defaultCardButtons.editSettings": {
+    "defaultMessage": "编辑 {name} 设置"
+  },
+  "defaultCardButtons.getStarted": {
+    "defaultMessage": "开始使用 Goose！"
+  },
+  "defaultProviderSetupForm.apiHostLabel": {
+    "defaultMessage": "API 主机"
+  },
+  "defaultProviderSetupForm.apiHostPlaceholder": {
+    "defaultMessage": "https://api.example.com"
+  },
+  "defaultProviderSetupForm.apiKeyLabel": {
+    "defaultMessage": "API 密钥"
+  },
+  "defaultProviderSetupForm.apiKeyPlaceholder": {
+    "defaultMessage": "你的 API 密钥"
+  },
+  "defaultProviderSetupForm.hideOptions": {
+    "defaultMessage": "隐藏 {count} 个选项"
+  },
+  "defaultProviderSetupForm.loadingConfig": {
+    "defaultMessage": "正在加载配置值..."
+  },
+  "defaultProviderSetupForm.modelsLabel": {
+    "defaultMessage": "模型"
+  },
+  "defaultProviderSetupForm.modelsPlaceholder": {
+    "defaultMessage": "model-a, model-b"
+  },
+  "defaultProviderSetupForm.noConfigParameters": {
+    "defaultMessage": "该提供商没有配置参数。"
+  },
+  "defaultProviderSetupForm.showOptions": {
+    "defaultMessage": "显示 {count} 个选项"
+  },
+  "diagnosticsModal.attachHint": {
+    "defaultMessage": "如果你要提交 问题，建议附上诊断报告。"
+  },
+  "diagnosticsModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "diagnosticsModal.configSettings": {
+    "defaultMessage": "配置设置"
+  },
+  "diagnosticsModal.description": {
+    "defaultMessage": "你可以下载一个诊断 zip 文件与团队分享，或直接在 GitHub 上提交一个已预填系统信息的问题。诊断报告包含以下内容："
+  },
+  "diagnosticsModal.diagnosticsErrorMsg": {
+    "defaultMessage": "下载诊断信息失败"
+  },
+  "diagnosticsModal.diagnosticsErrorTitle": {
+    "defaultMessage": "诊断错误"
+  },
+  "diagnosticsModal.download": {
+    "defaultMessage": "下载"
+  },
+  "diagnosticsModal.downloading": {
+    "defaultMessage": "下载中..."
+  },
+  "diagnosticsModal.fileBug": {
+    "defaultMessage": "在 GitHub 上提交问题"
+  },
+  "diagnosticsModal.logFiles": {
+    "defaultMessage": "最近的日志文件"
+  },
+  "diagnosticsModal.opening": {
+    "defaultMessage": "打开中..."
+  },
+  "diagnosticsModal.reportProblem": {
+    "defaultMessage": "报告问题"
+  },
+  "diagnosticsModal.sensitiveWarning": {
+    "defaultMessage": "如果你的会话包含敏感信息，请不要公开分享诊断文件。"
+  },
+  "diagnosticsModal.sessionMessages": {
+    "defaultMessage": "当前会话消息"
+  },
+  "diagnosticsModal.systemInfo": {
+    "defaultMessage": "基础系统信息"
+  },
+  "diagnosticsModal.systemInfoErrorMsg": {
+    "defaultMessage": "获取系统信息失败"
+  },
+  "diagnosticsModal.systemInfoErrorTitle": {
+    "defaultMessage": "错误"
+  },
+  "dialog.close": {
+    "defaultMessage": "关闭"
+  },
+  "dictationSettings.addApiKey": {
+    "defaultMessage": "添加 API 密钥"
+  },
+  "dictationSettings.apiKey": {
+    "defaultMessage": "API 密钥"
+  },
+  "dictationSettings.cancel": {
+    "defaultMessage": "取消"
+  },
+  "dictationSettings.chooseVoiceConversion": {
+    "defaultMessage": "选择语音转文字的方式"
+  },
+  "dictationSettings.configureApiKey": {
+    "defaultMessage": "在 <b>{settingsPath}</b> 中配置 API 密钥"
+  },
+  "dictationSettings.configured": {
+    "defaultMessage": "(配置d)"
+  },
+  "dictationSettings.configuredIn": {
+    "defaultMessage": "✓ 已在 {settingsPath} 中配置"
+  },
+  "dictationSettings.disabled": {
+    "defaultMessage": "已禁用"
+  },
+  "dictationSettings.enterApiKey": {
+    "defaultMessage": "输入你的 API 密钥"
+  },
+  "dictationSettings.notConfigured": {
+    "defaultMessage": "（未配置）"
+  },
+  "dictationSettings.removeApiKey": {
+    "defaultMessage": "移除 API 密钥"
+  },
+  "dictationSettings.requiredForTranscription": {
+    "defaultMessage": "转录所必需"
+  },
+  "dictationSettings.save": {
+    "defaultMessage": "保存"
+  },
+  "dictationSettings.updateApiKey": {
+    "defaultMessage": "更新 API 密钥"
+  },
+  "dictationSettings.voiceDictationProvider": {
+    "defaultMessage": "语音转写提供商"
+  },
+  "dirSwitcher.failedToUpdateWorkingDir": {
+    "defaultMessage": "更新工作目录失败"
+  },
+  "elicitationRequest.cancelled": {
+    "defaultMessage": "信息请求已取消。"
+  },
+  "elicitationRequest.defaultMessage": {
+    "defaultMessage": "Goose 需要你提供一些信息。"
+  },
+  "elicitationRequest.expired": {
+    "defaultMessage": "此请求已过期。扩展需要重新发起请求。"
+  },
+  "elicitationRequest.submit": {
+    "defaultMessage": "提交"
+  },
+  "elicitationRequest.submitted": {
+    "defaultMessage": "信息已提交"
+  },
+  "elicitationRequest.waitingForResponse": {
+    "defaultMessage": "等待你的响应（剩余 {timeRemaining}）"
+  },
+  "envVarsSection.add": {
+    "defaultMessage": "添加"
+  },
+  "envVarsSection.bothRequired": {
+    "defaultMessage": "必须同时填写变量名和值"
+  },
+  "envVarsSection.envVarsDescription": {
+    "defaultMessage": "添加环境变量键值对。填写名称和值后点击“+”按钮添加。对于已有的密钥值，可点击编辑按钮修改。"
+  },
+  "envVarsSection.environmentVariables": {
+    "defaultMessage": "环境变量"
+  },
+  "envVarsSection.noSpaces": {
+    "defaultMessage": "变量名不能包含空格"
+  },
+  "envVarsSection.value": {
+    "defaultMessage": "值"
+  },
+  "envVarsSection.variableName": {
+    "defaultMessage": "变量名"
+  },
+  "environmentBadge.dev": {
+    "defaultMessage": "开发版"
+  },
+  "errorBoundary.errorGeneric": {
+    "defaultMessage": "发生错误。"
+  },
+  "errorBoundary.errorWithVersion": {
+    "defaultMessage": "Goose v{version} 发生错误。"
+  },
+  "errorBoundary.heading": {
+    "defaultMessage": "出错了！"
+  },
+  "errorBoundary.reload": {
+    "defaultMessage": "重新加载"
+  },
+  "extensionConfigFields.commandLabel": {
+    "defaultMessage": "命令"
+  },
+  "extensionConfigFields.commandPlaceholder": {
+    "defaultMessage": "例如：npx -y @modelcontextprotocol/my-extension [filepath]"
+  },
+  "extensionConfigFields.commandRequired": {
+    "defaultMessage": "命令为必填项"
+  },
+  "extensionConfigFields.endpointLabel": {
+    "defaultMessage": "端点"
+  },
+  "extensionConfigFields.endpointPlaceholder": {
+    "defaultMessage": "输入端点 URL..."
+  },
+  "extensionConfigFields.endpointRequired": {
+    "defaultMessage": "端点 URL 为必填项"
+  },
+  "extensionInfoFields.descriptionLabel": {
+    "defaultMessage": "描述"
+  },
+  "extensionInfoFields.descriptionPlaceholder": {
+    "defaultMessage": "可选描述..."
+  },
+  "extensionInfoFields.extensionName": {
+    "defaultMessage": "扩展名称"
+  },
+  "extensionInfoFields.extensionNamePlaceholder": {
+    "defaultMessage": "输入扩展名称..."
+  },
+  "extensionInfoFields.nameRequired": {
+    "defaultMessage": "名称为必填项"
+  },
+  "extensionInfoFields.typeHttp": {
+    "defaultMessage": "HTTP"
+  },
+  "extensionInfoFields.typeLabel": {
+    "defaultMessage": "类型"
+  },
+  "extensionInfoFields.typeSseUnsupported": {
+    "defaultMessage": "SSE（不支持）"
+  },
+  "extensionInfoFields.typeStandardIo": {
+    "defaultMessage": "标准输入输出（STDIO）"
+  },
+  "extensionInfoFields.typeStdio": {
+    "defaultMessage": "STDIO"
+  },
+  "extensionInfoFields.typeStreamableHttp": {
+    "defaultMessage": "可流式 HTTP"
+  },
+  "extensionInstallModal.alreadyInstalledMessage": {
+    "defaultMessage": "扩展“{name}”已成功安装。请开启一个新的聊天会话以使用它。"
+  },
+  "extensionInstallModal.alreadyInstalledTitle": {
+    "defaultMessage": "扩展“{name}”已安装"
+  },
+  "extensionInstallModal.blockedMessage": {
+    "defaultMessage": "此扩展命令不在允许列表中，安装已被阻止。扩展：{name} 命令：{command} 如需批准，请联系管理员。"
+  },
+  "extensionInstallModal.blockedTitle": {
+    "defaultMessage": "扩展安装已阻止"
+  },
+  "extensionInstallModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "extensionInstallModal.installAnyway": {
+    "defaultMessage": "仍然安装"
+  },
+  "extensionInstallModal.installing": {
+    "defaultMessage": "安装中..."
+  },
+  "extensionInstallModal.no": {
+    "defaultMessage": "否"
+  },
+  "extensionInstallModal.ok": {
+    "defaultMessage": "确定"
+  },
+  "extensionInstallModal.trustedMessage": {
+    "defaultMessage": "确定要安装扩展 {name} 吗？命令：{command}"
+  },
+  "extensionInstallModal.trustedTitle": {
+    "defaultMessage": "确认安装扩展"
+  },
+  "extensionInstallModal.unknownCommand": {
+    "defaultMessage": "未知命令"
+  },
+  "extensionInstallModal.untrustedMessageWithCommand": {
+    "defaultMessage": "{securityMessage} 扩展：{name} 命令：{command} 如果你不确定其安全性，请联系管理员。"
+  },
+  "extensionInstallModal.untrustedMessageWithUrl": {
+    "defaultMessage": "{securityMessage} 扩展：{name} URL：{url} 如果你不确定其安全性，请联系管理员。"
+  },
+  "extensionInstallModal.untrustedSecurityMessage": {
+    "defaultMessage": "此扩展命令不在允许列表中，它将能够访问你的会话并提供额外功能。安装不受信任来源的扩展可能带来安全风险。"
+  },
+  "extensionInstallModal.untrustedTitle": {
+    "defaultMessage": "安装不受信任的扩展？"
+  },
+  "extensionInstallModal.yes": {
+    "defaultMessage": "是"
+  },
+  "extensionItem.configureExtension": {
+    "defaultMessage": "配置 {name} 扩展"
+  },
+  "extensionItem.toggleExtension": {
+    "defaultMessage": "切换 {name} 扩展的开关状态"
+  },
+  "extensionList.availableExtensions": {
+    "defaultMessage": "可用扩展（{count}）"
+  },
+  "extensionList.builtInExtension": {
+    "defaultMessage": "内置扩展"
+  },
+  "extensionList.defaultExtensions": {
+    "defaultMessage": "默认扩展（{count}）"
+  },
+  "extensionList.noExtensions": {
+    "defaultMessage": "没有可用扩展"
+  },
+  "extensionModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "extensionModal.closeWithoutSaving": {
+    "defaultMessage": "关闭且不保存"
+  },
+  "extensionModal.confirmRemoval": {
+    "defaultMessage": "确认移除"
+  },
+  "extensionModal.deleteDescription": {
+    "defaultMessage": "这会永久移除此扩展及其所有设置。"
+  },
+  "extensionModal.deleteExtensionTitle": {
+    "defaultMessage": "删除扩展“{name}”"
+  },
+  "extensionModal.installationNotes": {
+    "defaultMessage": "安装说明"
+  },
+  "extensionModal.removeExtension": {
+    "defaultMessage": "移除扩展"
+  },
+  "extensionModal.unsavedChangesMessage": {
+    "defaultMessage": "你对扩展配置有未保存的更改。确定要关闭且不保存吗？"
+  },
+  "extensionModal.unsavedChangesTitle": {
+    "defaultMessage": "未保存的更改"
+  },
+  "extensionTimeoutField.timeoutLabel": {
+    "defaultMessage": "超时"
+  },
+  "extensionsSection.addCustomExtension": {
+    "defaultMessage": "添加自定义扩展"
+  },
+  "extensionsSection.addExtension": {
+    "defaultMessage": "添加扩展"
+  },
+  "extensionsSection.browseExtensions": {
+    "defaultMessage": "浏览扩展"
+  },
+  "extensionsSection.saveChanges": {
+    "defaultMessage": "保存更改"
+  },
+  "extensionsSection.updateExtension": {
+    "defaultMessage": "更新扩展"
+  },
+  "extensionsView.addCustomExtension": {
+    "defaultMessage": "添加自定义扩展"
+  },
+  "extensionsView.addExtension": {
+    "defaultMessage": "添加扩展"
+  },
+  "extensionsView.browseExtensions": {
+    "defaultMessage": "浏览扩展"
+  },
+  "extensionsView.defaultNote": {
+    "defaultMessage": "此处启用的扩展会作为新聊天的默认扩展。你也可以在聊天过程中切换当前启用的扩展。"
+  },
+  "extensionsView.description": {
+    "defaultMessage": "这些扩展使用模型上下文协议（MCP）。它们可以通过三个主要组件扩展 Goose 的能力：提示词、资源和工具。按 {searchShortcut} 可搜索。"
+  },
+  "extensionsView.heading": {
+    "defaultMessage": "扩展"
+  },
+  "extensionsView.searchPlaceholder": {
+    "defaultMessage": "搜索扩展..."
+  },
+  "externalBackendSection.certFingerprint": {
+    "defaultMessage": "Certificate Fingerprint (可选)"
+  },
+  "externalBackendSection.certFingerprintHelp": {
+    "defaultMessage": "固定指定的 TLS 证书指纹。如果留空，将在首次使用时信任该证书（TOFU）。"
+  },
+  "externalBackendSection.certFingerprintPlaceholder": {
+    "defaultMessage": "AA:BB:CC:... 或 sha256/base64"
+  },
+  "externalBackendSection.description": {
+    "defaultMessage": "默认情况下 Goose 会为你启动一个服务器。你也可以在这里连接到外部 Goose 服务器。"
+  },
+  "externalBackendSection.restartNote": {
+    "defaultMessage": "更改后需要重启 Goose 才会生效。新的聊天窗口将连接到外部服务器。"
+  },
+  "externalBackendSection.secretKey": {
+    "defaultMessage": "密钥"
+  },
+  "externalBackendSection.secretKeyHelp": {
+    "defaultMessage": "在 goosed 服务器上配置的密钥（GOOSE_SERVER__SECRET_KEY）"
+  },
+  "externalBackendSection.secretKeyPlaceholder": {
+    "defaultMessage": "输入服务器密钥"
+  },
+  "externalBackendSection.serverUrl": {
+    "defaultMessage": "服务器 URL"
+  },
+  "externalBackendSection.title": {
+    "defaultMessage": "Goose 服务器"
+  },
+  "externalBackendSection.urlFormatError": {
+    "defaultMessage": "URL 格式无效"
+  },
+  "externalBackendSection.urlProtocolError": {
+    "defaultMessage": "URL 必须使用 http 或 https 协议"
+  },
+  "externalBackendSection.useExternalServer": {
+    "defaultMessage": "使用外部服务器"
+  },
+  "externalBackendSection.useExternalServerDescription": {
+    "defaultMessage": "连接到其他地方运行的 Goose 服务器（需要重启应用）"
+  },
+  "freeOptionCards.chooseOption": {
+    "defaultMessage": "选择一种方式开始使用。"
+  },
+  "freeOptionCards.freeAndPrivate": {
+    "defaultMessage": "免费且私密"
+  },
+  "freeOptionCards.localModelDescription": {
+    "defaultMessage": "下载模型并完全在本机运行。无需 API 密钥，无需账号。"
+  },
+  "freeOptionCards.localModelTitle": {
+    "defaultMessage": "使用本地模型"
+  },
+  "freeOptionCards.nanogptDescription": {
+    "defaultMessage": "注册即可获得 7 天 6000 万免费 token。"
+  },
+  "freeOptionCards.nanogptTitle": {
+    "defaultMessage": "NanoGPT"
+  },
+  "freeOptionCards.retry": {
+    "defaultMessage": "重试"
+  },
+  "freeOptionCards.tetrateDescription": {
+    "defaultMessage": "自动完成设置，接入多个 AI 模型。注册即可获得 10 美元额度。"
+  },
+  "freeOptionCards.tetrateTitle": {
+    "defaultMessage": "Agent Router by Tetrate"
+  },
+  "freeOptionCards.unexpectedError": {
+    "defaultMessage": "设置过程中发生意外错误。"
+  },
+  "gatewaySettings.botFatherInstructions": {
+    "defaultMessage": "在手机上打开 @BotFather，发送 /newbot，并按提示为你的机器人命名。BotFather 会回复一个 API 令牌，请粘贴到下方。"
+  },
+  "gatewaySettings.close": {
+    "defaultMessage": "关闭"
+  },
+  "gatewaySettings.expiresIn": {
+    "defaultMessage": "{time} 后过期"
+  },
+  "gatewaySettings.failedToGeneratePairingCode": {
+    "defaultMessage": "生成配对码失败"
+  },
+  "gatewaySettings.failedToRemove": {
+    "defaultMessage": "移除失败"
+  },
+  "gatewaySettings.failedToStart": {
+    "defaultMessage": "启动失败"
+  },
+  "gatewaySettings.failedToStop": {
+    "defaultMessage": "停止失败"
+  },
+  "gatewaySettings.failedToUnpairUser": {
+    "defaultMessage": "取消用户配对失败"
+  },
+  "gatewaySettings.loading": {
+    "defaultMessage": "加载中..."
+  },
+  "gatewaySettings.pairDevice": {
+    "defaultMessage": "配对设备"
+  },
+  "gatewaySettings.pairedUsers": {
+    "defaultMessage": "已配对用户"
+  },
+  "gatewaySettings.pairingCode": {
+    "defaultMessage": "配对码"
+  },
+  "gatewaySettings.pasteBotToken": {
+    "defaultMessage": "在此粘贴机器人令牌"
+  },
+  "gatewaySettings.remove": {
+    "defaultMessage": "移除"
+  },
+  "gatewaySettings.running": {
+    "defaultMessage": "运行中"
+  },
+  "gatewaySettings.sendCodeToPair": {
+    "defaultMessage": "将此代码发送给你的 {gatewayType} 机器人以完成配对。"
+  },
+  "gatewaySettings.start": {
+    "defaultMessage": "启动"
+  },
+  "gatewaySettings.stop": {
+    "defaultMessage": "停止"
+  },
+  "gatewaySettings.stopped": {
+    "defaultMessage": "已停止"
+  },
+  "gatewaySettings.telegram": {
+    "defaultMessage": "Telegram 网关"
+  },
+  "goosehintsModal.close": {
+    "defaultMessage": "关闭"
+  },
+  "goosehintsModal.developer": {
+    "defaultMessage": "Developer"
+  },
+  "goosehintsModal.dialogDescription": {
+    "defaultMessage": "提供关于你项目的额外上下文，帮助 Goose 更好地理解和协作。"
+  },
+  "goosehintsModal.dialogTitle": {
+    "defaultMessage": "配置项目提示 (.goosehints)"
+  },
+  "goosehintsModal.errorReading": {
+    "defaultMessage": "读取 .goosehints 文件时出错：{error}"
+  },
+  "goosehintsModal.failedToAccess": {
+    "defaultMessage": "无法访问 .goosehints 文件"
+  },
+  "goosehintsModal.failedToSave": {
+    "defaultMessage": "保存 .goosehints 文件失败"
+  },
+  "goosehintsModal.fileCreating": {
+    "defaultMessage": "正在创建新的 .goosehints 文件：{filePath}"
+  },
+  "goosehintsModal.fileFound": {
+    "defaultMessage": "已找到 .goosehints 文件：{filePath}"
+  },
+  "goosehintsModal.helpText1": {
+    "defaultMessage": ".goosehints 是一个文本文件，用于为你的项目提供额外上下文，并改善与 Goose 的沟通。"
+  },
+  "goosehintsModal.helpText2": {
+    "defaultMessage": "请确保已在扩展页面启用 {bold} 扩展。使用 .goosehints 必须启用该扩展。更新 .goosehints 后，需要重启当前会话才会生效。"
+  },
+  "goosehintsModal.helpText3": {
+    "defaultMessage": "更多信息请见 {link}。"
+  },
+  "goosehintsModal.helpTextLink": {
+    "defaultMessage": "如何使用 .goosehints"
+  },
+  "goosehintsModal.placeholder": {
+    "defaultMessage": "在此输入项目提示..."
+  },
+  "goosehintsModal.save": {
+    "defaultMessage": "保存"
+  },
+  "goosehintsModal.savedSuccessfully": {
+    "defaultMessage": "保存成功"
+  },
+  "goosehintsModal.saving": {
+    "defaultMessage": "正在保存..."
+  },
+  "goosehintsSection.configure": {
+    "defaultMessage": "配置"
+  },
+  "goosehintsSection.description": {
+    "defaultMessage": "配置项目的 .goosehints 文件，为 Goose 提供额外上下文。"
+  },
+  "goosehintsSection.title": {
+    "defaultMessage": "项目提示 (.goosehints)"
+  },
+  "greeting.readyToBuild": {
+    "defaultMessage": "准备开始做点厉害的东西了吗？"
+  },
+  "greeting.readyToCreateGreat": {
+    "defaultMessage": "准备好创作点精彩的东西了吗？"
+  },
+  "greeting.readyToGetStarted": {
+    "defaultMessage": "准备开始了吗？"
+  },
+  "greeting.whatCanBeAchieved": {
+    "defaultMessage": "今天想达成什么？"
+  },
+  "greeting.whatCanBeBuilt": {
+    "defaultMessage": "今天想做点什么出来？"
+  },
+  "greeting.whatNeedsToBeDone": {
+    "defaultMessage": "有什么需要完成？"
+  },
+  "greeting.whatProgress": {
+    "defaultMessage": "今天想推进到哪一步？"
+  },
+  "greeting.whatProjectNeedsAttention": {
+    "defaultMessage": "哪个项目现在最需要处理？"
+  },
+  "greeting.whatProjectReadyToBegin": {
+    "defaultMessage": "哪个项目已经准备好开始了？"
+  },
+  "greeting.whatShallWeCreate": {
+    "defaultMessage": "今天我们来做点什么？"
+  },
+  "greeting.whatTaskAwaits": {
+    "defaultMessage": "接下来要处理什么任务？"
+  },
+  "greeting.whatToAccomplish": {
+    "defaultMessage": "你想完成什么？"
+  },
+  "greeting.whatToExplore": {
+    "defaultMessage": "你想探索什么？"
+  },
+  "greeting.whatToTackle": {
+    "defaultMessage": "你想先解决什么？"
+  },
+  "greeting.whatToWorkOn": {
+    "defaultMessage": "你想处理什么？"
+  },
+  "greeting.whatsNextChallenge": {
+    "defaultMessage": "下一个挑战是什么？"
+  },
+  "greeting.whatsOnYourMind": {
+    "defaultMessage": "你现在在想什么？"
+  },
+  "greeting.whatsTheMission": {
+    "defaultMessage": "今天的目标是什么？"
+  },
+  "greeting.whatsThePlan": {
+    "defaultMessage": "今天打算做什么？"
+  },
+  "groupedExtensionLoadingToast.askGoose": {
+    "defaultMessage": "询问 Goose"
+  },
+  "groupedExtensionLoadingToast.collapseDetails": {
+    "defaultMessage": "收起详情"
+  },
+  "groupedExtensionLoadingToast.copied": {
+    "defaultMessage": "已复制！"
+  },
+  "groupedExtensionLoadingToast.copyError": {
+    "defaultMessage": "复制出错"
+  },
+  "groupedExtensionLoadingToast.expandDetails": {
+    "defaultMessage": "展开详情"
+  },
+  "groupedExtensionLoadingToast.failedToAddExtension": {
+    "defaultMessage": "添加扩展失败"
+  },
+  "groupedExtensionLoadingToast.failedToLoad": {
+    "defaultMessage": "{count,plural,one{# 个扩展加载失败} other{# 个扩展加载失败}}"
+  },
+  "groupedExtensionLoadingToast.loadingExtensions": {
+    "defaultMessage": "{count,plural,one{正在加载 # 个扩展...} other{正在加载 # 个扩展...}}"
+  },
+  "groupedExtensionLoadingToast.partiallyLoaded": {
+    "defaultMessage": "{totalCount,plural,one{已加载 {successCount}/# 个扩展} other{已加载 {successCount}/# 个扩展}}"
+  },
+  "groupedExtensionLoadingToast.showDetails": {
+    "defaultMessage": "查看详情"
+  },
+  "groupedExtensionLoadingToast.showLess": {
+    "defaultMessage": "收起"
+  },
+  "groupedExtensionLoadingToast.successfullyLoaded": {
+    "defaultMessage": "{count,plural,one{成功加载 # 个扩展} other{成功加载 # 个扩展}}"
+  },
+  "headersSection.add": {
+    "defaultMessage": "Add"
+  },
+  "headersSection.bothRequired": {
+    "defaultMessage": "Both header name and value must be entered"
+  },
+  "headersSection.duplicateHeader": {
+    "defaultMessage": "A header with this name already exists"
+  },
+  "headersSection.headerName": {
+    "defaultMessage": "请求头 name"
+  },
+  "headersSection.headersDescription": {
+    "defaultMessage": "Add custom HTTP headers to include in requests to the MCP server. Click the \"+\" button to add after filling both fields."
+  },
+  "headersSection.noSpaces": {
+    "defaultMessage": "请求头 name cannot contain spaces"
+  },
+  "headersSection.requestHeaders": {
+    "defaultMessage": "Request Headers"
+  },
+  "headersSection.value": {
+    "defaultMessage": "Value"
+  },
+  "huggingFaceModelSearch.download": {
+    "defaultMessage": "Download"
+  },
+  "huggingFaceModelSearch.downloaded": {
+    "defaultMessage": "Downloaded"
+  },
+  "huggingFaceModelSearch.downloading": {
+    "defaultMessage": "Downloading…"
+  },
+  "huggingFaceModelSearch.loadingVariants": {
+    "defaultMessage": "加载中 variants..."
+  },
+  "huggingFaceModelSearch.noGgufModels": {
+    "defaultMessage": "No GGUF models found for this query."
+  },
+  "huggingFaceModelSearch.recommended": {
+    "defaultMessage": "Recommended"
+  },
+  "huggingFaceModelSearch.searchError": {
+    "defaultMessage": "搜索 error: {details}"
+  },
+  "huggingFaceModelSearch.searchFailed": {
+    "defaultMessage": "搜索 failed. Please try again."
+  },
+  "huggingFaceModelSearch.searchHuggingFace": {
+    "defaultMessage": "搜索 HuggingFace"
+  },
+  "huggingFaceModelSearch.searchNoData": {
+    "defaultMessage": "搜索 returned no data."
+  },
+  "huggingFaceModelSearch.searchPlaceholder": {
+    "defaultMessage": "搜索 for GGUF models..."
+  },
+  "huggingFaceModelSearch.tooLarge": {
+    "defaultMessage": "May not fit in memory ({size} model, {available} available)"
+  },
+  "imagePreview.altText": {
+    "defaultMessage": "goose image"
+  },
+  "imagePreview.clickToCollapse": {
+    "defaultMessage": "Click to collapse"
+  },
+  "imagePreview.clickToExpand": {
+    "defaultMessage": "Click to expand"
+  },
+  "imagePreview.unableToLoad": {
+    "defaultMessage": "Unable to load image"
+  },
+  "importRecipeForm.cancel": {
+    "defaultMessage": "取消"
+  },
+  "importRecipeForm.deeplinkHint": {
+    "defaultMessage": "Paste a recipe 深链接 starting with \"goose://recipe?config=\""
+  },
+  "importRecipeForm.deeplinkPlaceholder": {
+    "defaultMessage": "Paste your goose://recipe?config=... 深链接 here"
+  },
+  "importRecipeForm.example": {
+    "defaultMessage": "example"
+  },
+  "importRecipeForm.expectedRecipeStructure": {
+    "defaultMessage": "Expected 配方 Structure"
+  },
+  "importRecipeForm.importRecipeButton": {
+    "defaultMessage": "导入 配方"
+  },
+  "importRecipeForm.importRecipeTitle": {
+    "defaultMessage": "导入 配方"
+  },
+  "importRecipeForm.importing": {
+    "defaultMessage": "导入ing..."
+  },
+  "importRecipeForm.or": {
+    "defaultMessage": "OR"
+  },
+  "importRecipeForm.recipeDeeplinkLabel": {
+    "defaultMessage": "配方 深链接"
+  },
+  "importRecipeForm.recipeFileHint": {
+    "defaultMessage": "Upload a YAML or JSON file containing the recipe structure"
+  },
+  "importRecipeForm.recipeFileLabel": {
+    "defaultMessage": "配方 File"
+  },
+  "importRecipeForm.reviewWarning": {
+    "defaultMessage": "Ensure you review contents of recipe files before adding them to your goose interface."
+  },
+  "importRecipeForm.schemaDescription": {
+    "defaultMessage": "Your YAML or JSON file should follow this structure. Required fields are: title, description, and either instructions or prompt."
+  },
+  "inlineEditText.clickToEdit": {
+    "defaultMessage": "Click to edit"
+  },
+  "inlineEditText.doubleClickToEdit": {
+    "defaultMessage": "Double-click to edit"
+  },
+  "inlineEditText.enterText": {
+    "defaultMessage": "Enter text"
+  },
+  "inlineEditText.failedToSave": {
+    "defaultMessage": "失败 to save"
+  },
+  "instructionsEditor.cancel": {
+    "defaultMessage": "取消"
+  },
+  "instructionsEditor.insertExample": {
+    "defaultMessage": "Insert Example"
+  },
+  "instructionsEditor.label": {
+    "defaultMessage": "Instructions"
+  },
+  "instructionsEditor.placeholder": {
+    "defaultMessage": "Detailed instructions for the AI, hidden from the user"
+  },
+  "instructionsEditor.save": {
+    "defaultMessage": "保存 Instructions"
+  },
+  "instructionsEditor.syntaxHelp": {
+    "defaultMessage": "Use {code} syntax to define parameters that users can fill in"
+  },
+  "instructionsEditor.title": {
+    "defaultMessage": "Instructions 编辑or"
+  },
+  "jsonSchemaEditor.cancel": {
+    "defaultMessage": "取消"
+  },
+  "jsonSchemaEditor.description": {
+    "defaultMessage": "Define the expected structure of the AI's response using JSON Schema format"
+  },
+  "jsonSchemaEditor.insertExample": {
+    "defaultMessage": "Insert Example"
+  },
+  "jsonSchemaEditor.invalidJson": {
+    "defaultMessage": "Invalid JSON format"
+  },
+  "jsonSchemaEditor.label": {
+    "defaultMessage": "Response JSON Schema"
+  },
+  "jsonSchemaEditor.save": {
+    "defaultMessage": "保存 Schema"
+  },
+  "jsonSchemaEditor.title": {
+    "defaultMessage": "JSON Schema 编辑or"
+  },
+  "jsonSchemaForm.cancel": {
+    "defaultMessage": "取消"
+  },
+  "jsonSchemaForm.fieldRequired": {
+    "defaultMessage": "This field is 必填"
+  },
+  "jsonSchemaForm.maxLength": {
+    "defaultMessage": "Maximum length is {maxLength}"
+  },
+  "jsonSchemaForm.maxValue": {
+    "defaultMessage": "Maximum value is {maximum}"
+  },
+  "jsonSchemaForm.minLength": {
+    "defaultMessage": "Minimum length is {minLength}"
+  },
+  "jsonSchemaForm.minValue": {
+    "defaultMessage": "Minimum value is {minimum}"
+  },
+  "jsonSchemaForm.noFields": {
+    "defaultMessage": "否 fields to display"
+  },
+  "jsonSchemaForm.selectPlaceholder": {
+    "defaultMessage": "Select..."
+  },
+  "jsonSchemaForm.submit": {
+    "defaultMessage": "Submit"
+  },
+  "keyValueEditor.addValue": {
+    "defaultMessage": "Add pre-configured value"
+  },
+  "keyValueEditor.defaultKeyPlaceholder": {
+    "defaultMessage": "Parameter name..."
+  },
+  "keyValueEditor.defaultValuePlaceholder": {
+    "defaultMessage": "Parameter value..."
+  },
+  "keyValueEditor.removeValue": {
+    "defaultMessage": "Remove pre-configured value {key}"
+  },
+  "keyboardShortcuts.alwaysOnTopDescription": {
+    "defaultMessage": "切换窗口置顶状态"
+  },
+  "keyboardShortcuts.alwaysOnTopLabel": {
+    "defaultMessage": "窗口置顶"
+  },
+  "keyboardShortcuts.cancel": {
+    "defaultMessage": "取消"
+  },
+  "keyboardShortcuts.categoryApplication": {
+    "defaultMessage": "应用快捷键"
+  },
+  "keyboardShortcuts.categoryApplicationDescription": {
+    "defaultMessage": "这些快捷键会在 Goose 作为当前活动应用时生效"
+  },
+  "keyboardShortcuts.categoryGlobal": {
+    "defaultMessage": "全局快捷键"
+  },
+  "keyboardShortcuts.categoryGlobalDescription": {
+    "defaultMessage": "这些快捷键在整个系统范围内生效，即使 Goose 没有获得焦点"
+  },
+  "keyboardShortcuts.categorySearch": {
+    "defaultMessage": "搜索快捷键"
+  },
+  "keyboardShortcuts.categorySearchDescription": {
+    "defaultMessage": "这些快捷键会在对话中进行搜索时生效"
+  },
+  "keyboardShortcuts.categoryWindow": {
+    "defaultMessage": "窗口快捷键"
+  },
+  "keyboardShortcuts.categoryWindowDescription": {
+    "defaultMessage": "这些快捷键用于控制窗口行为"
+  },
+  "keyboardShortcuts.change": {
+    "defaultMessage": "更改"
+  },
+  "keyboardShortcuts.disabled": {
+    "defaultMessage": "已禁用"
+  },
+  "keyboardShortcuts.dismiss": {
+    "defaultMessage": "关闭"
+  },
+  "keyboardShortcuts.findDescription": {
+    "defaultMessage": "在对话中打开搜索"
+  },
+  "keyboardShortcuts.findLabel": {
+    "defaultMessage": "查找"
+  },
+  "keyboardShortcuts.findNextDescription": {
+    "defaultMessage": "跳转到下一个搜索结果"
+  },
+  "keyboardShortcuts.findNextLabel": {
+    "defaultMessage": "查找下一个"
+  },
+  "keyboardShortcuts.findPreviousDescription": {
+    "defaultMessage": "跳转到上一个搜索结果"
+  },
+  "keyboardShortcuts.findPreviousLabel": {
+    "defaultMessage": "查找上一个"
+  },
+  "keyboardShortcuts.focusWindowDescription": {
+    "defaultMessage": "从任意位置将 Goose 窗口切到前台"
+  },
+  "keyboardShortcuts.focusWindowLabel": {
+    "defaultMessage": "聚焦 Goose 窗口"
+  },
+  "keyboardShortcuts.loading": {
+    "defaultMessage": "加载中..."
+  },
+  "keyboardShortcuts.newChatDescription": {
+    "defaultMessage": "在当前窗口中新建聊天"
+  },
+  "keyboardShortcuts.newChatLabel": {
+    "defaultMessage": "新建聊天"
+  },
+  "keyboardShortcuts.newChatWindowDescription": {
+    "defaultMessage": "打开新的 Goose 窗口"
+  },
+  "keyboardShortcuts.newChatWindowLabel": {
+    "defaultMessage": "新建聊天窗口"
+  },
+  "keyboardShortcuts.openDirectoryDescription": {
+    "defaultMessage": "打开目录选择对话框"
+  },
+  "keyboardShortcuts.openDirectoryLabel": {
+    "defaultMessage": "打开目录"
+  },
+  "keyboardShortcuts.quickLauncherDescription": {
+    "defaultMessage": "打开快速启动器浮层"
+  },
+  "keyboardShortcuts.quickLauncherLabel": {
+    "defaultMessage": "快速启动器"
+  },
+  "keyboardShortcuts.reassignShortcut": {
+    "defaultMessage": "重新分配快捷键"
+  },
+  "keyboardShortcuts.resetAllShortcuts": {
+    "defaultMessage": "重置全部快捷键"
+  },
+  "keyboardShortcuts.resetShortcutsDetail": {
+    "defaultMessage": "这会将所有快捷键恢复为原始配置。"
+  },
+  "keyboardShortcuts.resetShortcutsMessage": {
+    "defaultMessage": "将所有键盘快捷键重置为默认值吗？"
+  },
+  "keyboardShortcuts.resetShortcutsTitle": {
+    "defaultMessage": "重置键盘快捷键"
+  },
+  "keyboardShortcuts.resetToDefaultsDescription": {
+    "defaultMessage": "将所有键盘快捷键恢复为原始配置"
+  },
+  "keyboardShortcuts.resetToDefaultsHeading": {
+    "defaultMessage": "恢复默认"
+  },
+  "keyboardShortcuts.restartDescription": {
+    "defaultMessage": "应用级快捷键（如“新建聊天”“设置”等）需要重启 Goose 后才会生效。全局快捷键（如“聚焦 Goose 窗口”“快速启动器”）会立即生效。"
+  },
+  "keyboardShortcuts.restartRequired": {
+    "defaultMessage": "需要重启"
+  },
+  "keyboardShortcuts.settingsDescription": {
+    "defaultMessage": "打开设置面板"
+  },
+  "keyboardShortcuts.settingsLabel": {
+    "defaultMessage": "设置"
+  },
+  "keyboardShortcuts.shortcutConflictSaveDetail": {
+    "defaultMessage": "保存后会从“{conflictLabel}”移除此快捷键，并将其分配给“{targetLabel}”。是否继续？"
+  },
+  "keyboardShortcuts.shortcutConflictTitle": {
+    "defaultMessage": "快捷键冲突"
+  },
+  "keyboardShortcuts.shortcutConflictToggleDetail": {
+    "defaultMessage": "启用后会从“{conflictLabel}”移除此快捷键，并将其分配给“{targetLabel}”。是否继续？"
+  },
+  "keyboardShortcuts.shortcutConflictToggleMessage": {
+    "defaultMessage": "快捷键 {shortcut} 已分配给“{conflictLabel}”。"
+  },
+  "keyboardShortcuts.toggleNavigationDescription": {
+    "defaultMessage": "显示或隐藏导航菜单"
+  },
+  "keyboardShortcuts.toggleNavigationLabel": {
+    "defaultMessage": "切换导航菜单"
+  },
+  "launcher.placeholder": {
+    "defaultMessage": "Ask goose anything..."
+  },
+  "loadingGoose.compacting": {
+    "defaultMessage": "Goose 正在压缩对话..."
+  },
+  "loadingGoose.idle": {
+    "defaultMessage": "Goose 正在处理中…"
+  },
+  "loadingGoose.loadingConversation": {
+    "defaultMessage": "正在加载对话..."
+  },
+  "loadingGoose.restartingAgent": {
+    "defaultMessage": "正在重启会话..."
+  },
+  "loadingGoose.streaming": {
+    "defaultMessage": "Goose 正在处理中…"
+  },
+  "loadingGoose.thinking": {
+    "defaultMessage": "Goose 正在思考…"
+  },
+  "loadingGoose.waiting": {
+    "defaultMessage": "Goose 正在等待…"
+  },
+  "localInferenceSettings.deleteConfirm": {
+    "defaultMessage": "要删除这个模型吗？之后仍可重新下载。"
+  },
+  "localInferenceSettings.description": {
+    "defaultMessage": "无需 API 密钥即可下载和管理用于本地推理的 LLM 模型。你可以搜索 HuggingFace 上的任意 GGUF 模型，或使用下方精选推荐。"
+  },
+  "localInferenceSettings.download": {
+    "defaultMessage": "下载"
+  },
+  "localInferenceSettings.downloadFailed": {
+    "defaultMessage": "下载失败"
+  },
+  "localInferenceSettings.downloadProgress": {
+    "defaultMessage": "{downloaded} / {total} ({percent}%)"
+  },
+  "localInferenceSettings.downloadedModels": {
+    "defaultMessage": "已下载模型"
+  },
+  "localInferenceSettings.downloading": {
+    "defaultMessage": "下载中"
+  },
+  "localInferenceSettings.featuredModels": {
+    "defaultMessage": "精选模型"
+  },
+  "localInferenceSettings.modelSettings": {
+    "defaultMessage": "模型设置"
+  },
+  "localInferenceSettings.modelSettingsTitle": {
+    "defaultMessage": "模型设置"
+  },
+  "localInferenceSettings.noModels": {
+    "defaultMessage": "暂无可用模型"
+  },
+  "localInferenceSettings.recommended": {
+    "defaultMessage": "推荐"
+  },
+  "localInferenceSettings.remaining": {
+    "defaultMessage": "剩余 {time}"
+  },
+  "localInferenceSettings.showAllFeatured": {
+    "defaultMessage": "显示全部精选模型（另外 {count} 个）"
+  },
+  "localInferenceSettings.showRecommendedOnly": {
+    "defaultMessage": "仅显示推荐"
+  },
+  "localInferenceSettings.title": {
+    "defaultMessage": "本地推理模型"
+  },
+  "localInferenceSettings.vision": {
+    "defaultMessage": "视觉"
+  },
+  "localInferenceSettings.visionEncoderDownloading": {
+    "defaultMessage": "视觉编码器下载中…"
+  },
+  "localInferenceSettings.visionEncoderNotDownloaded": {
+    "defaultMessage": "视觉编码器尚未下载"
+  },
+  "localModelManager.active": {
+    "defaultMessage": "当前使用"
+  },
+  "localModelManager.deleteConfirm": {
+    "defaultMessage": "要删除这个模型吗？之后仍可重新下载。"
+  },
+  "localModelManager.download": {
+    "defaultMessage": "下载"
+  },
+  "localModelManager.downloaded": {
+    "defaultMessage": "已下载"
+  },
+  "localModelManager.gpuAcceleration": {
+    "defaultMessage": "支持 GPU 加速（NVIDIA 使用 CUDA，Apple Silicon 使用 Metal）。需要在构建时启用 GPU 功能才能使用硬件加速。"
+  },
+  "localModelManager.noModels": {
+    "defaultMessage": "暂无可用模型"
+  },
+  "localModelManager.recommended": {
+    "defaultMessage": "推荐"
+  },
+  "localModelManager.recommendedForHardware": {
+    "defaultMessage": "适合你的硬件"
+  },
+  "localModelManager.showAllModels": {
+    "defaultMessage": "显示全部模型（另外 {count} 个）"
+  },
+  "localModelManager.showRecommendedOnly": {
+    "defaultMessage": "仅显示推荐"
+  },
+  "localModelPicker.back": {
+    "defaultMessage": "返回"
+  },
+  "localModelPicker.bestForMachine": {
+    "defaultMessage": "最适合你的机器"
+  },
+  "localModelPicker.cancelDownload": {
+    "defaultMessage": "取消下载"
+  },
+  "localModelPicker.checkingModels": {
+    "defaultMessage": "正在检查可用模型..."
+  },
+  "localModelPicker.downloadModel": {
+    "defaultMessage": "下载 {modelId}（{size}）"
+  },
+  "localModelPicker.downloading": {
+    "defaultMessage": "正在下载 {modelId}"
+  },
+  "localModelPicker.failedToLoad": {
+    "defaultMessage": "加载可用模型失败，请重试。"
+  },
+  "localModelPicker.failedToStartDownload": {
+    "defaultMessage": "启动下载失败，请重试。"
+  },
+  "localModelPicker.hideOtherSizes": {
+    "defaultMessage": "收起其他大小"
+  },
+  "localModelPicker.localModelsNote": {
+    "defaultMessage": "本地模型会将所有内容保留在你的设备上，以实现完整隐私。性能和上下文窗口大小会因你的硬件和模型规模而异，也可能与云端提供商不同。"
+  },
+  "localModelPicker.lostConnection": {
+    "defaultMessage": "下载连接已断开，请重试。"
+  },
+  "localModelPicker.modelNotFound": {
+    "defaultMessage": "未找到模型"
+  },
+  "localModelPicker.ready": {
+    "defaultMessage": "就绪"
+  },
+  "localModelPicker.selectModel": {
+    "defaultMessage": "选择一个模型"
+  },
+  "localModelPicker.showOtherSizes": {
+    "defaultMessage": "显示其他 {count} 个大小"
+  },
+  "localModelPicker.startingDownload": {
+    "defaultMessage": "正在开始下载..."
+  },
+  "localModelPicker.tryAgain": {
+    "defaultMessage": "重试"
+  },
+  "localModelPicker.useModel": {
+    "defaultMessage": "使用 {modelId}"
+  },
+  "markdownContent.cancel": {
+    "defaultMessage": "取消"
+  },
+  "markdownContent.copyCode": {
+    "defaultMessage": "复制 code"
+  },
+  "markdownContent.failedToOpenLink": {
+    "defaultMessage": "失败 to 打开 Link"
+  },
+  "markdownContent.noApplicationFound": {
+    "defaultMessage": "No application found to open this link."
+  },
+  "markdownContent.open": {
+    "defaultMessage": "打开"
+  },
+  "markdownContent.openExternalLink": {
+    "defaultMessage": "打开 External Link"
+  },
+  "markdownContent.openProtocolLink": {
+    "defaultMessage": "打开 {protocol} link?"
+  },
+  "markdownContent.thisWillOpen": {
+    "defaultMessage": "This will open: {href}"
+  },
+  "mcpAppRenderer.appFallbackTitle": {
+    "defaultMessage": "App"
+  },
+  "mcpAppRenderer.cancelButton": {
+    "defaultMessage": "取消"
+  },
+  "mcpAppRenderer.close": {
+    "defaultMessage": "关闭"
+  },
+  "mcpAppRenderer.exitFullscreen": {
+    "defaultMessage": "Exit fullscreen"
+  },
+  "mcpAppRenderer.exitFullscreenTitle": {
+    "defaultMessage": "Exit fullscreen (Esc)"
+  },
+  "mcpAppRenderer.failedToInitSandbox": {
+    "defaultMessage": "失败 to initialize sandbox proxy"
+  },
+  "mcpAppRenderer.failedToLoadResource": {
+    "defaultMessage": "失败 to load resource"
+  },
+  "mcpAppRenderer.fullscreen": {
+    "defaultMessage": "Fullscreen"
+  },
+  "mcpAppRenderer.invalidUrl": {
+    "defaultMessage": "Invalid URL"
+  },
+  "mcpAppRenderer.movePipWindow": {
+    "defaultMessage": "Move Picture-in-Picture window (use arrow keys)"
+  },
+  "mcpAppRenderer.openButton": {
+    "defaultMessage": "打开"
+  },
+  "mcpAppRenderer.openExternalLinkTitle": {
+    "defaultMessage": "打开 External Link"
+  },
+  "mcpAppRenderer.openLinkDetail": {
+    "defaultMessage": "This will open: {url}"
+  },
+  "mcpAppRenderer.openProtocolLink": {
+    "defaultMessage": "打开 {protocol} link?"
+  },
+  "mcpAppRenderer.pictureInPicture": {
+    "defaultMessage": "Picture-in-Picture"
+  },
+  "mcpAppRenderer.playingInPip": {
+    "defaultMessage": "Playing in Picture-in-Picture"
+  },
+  "mcpUIResourceRenderer.cancelButton": {
+    "defaultMessage": "取消"
+  },
+  "mcpUIResourceRenderer.openButton": {
+    "defaultMessage": "打开"
+  },
+  "mcpUIResourceRenderer.openExternalLinkTitle": {
+    "defaultMessage": "打开 External Link"
+  },
+  "mcpUIResourceRenderer.openLinkDetail": {
+    "defaultMessage": "This will open: {url}"
+  },
+  "mcpUIResourceRenderer.openProtocolLink": {
+    "defaultMessage": "打开 {protocol} link?"
+  },
+  "mcpUIResourceRenderer.toastMessageReceived": {
+    "defaultMessage": "Message received for {message}."
+  },
+  "mcpUIResourceRenderer.toastTitle": {
+    "defaultMessage": "MCP-UI {message类型} message"
+  },
+  "mcpUIResourceRenderer.toastUnsupported": {
+    "defaultMessage": "Message received for {message}. {message类型} messages aren't supported yet, refer to console for more details."
+  },
+  "mentionPopover.itemsFound": {
+    "defaultMessage": "{count,plural,one{# item found} other{# items found}}"
+  },
+  "mentionPopover.loadingCommands": {
+    "defaultMessage": "加载中 commands..."
+  },
+  "mentionPopover.noCommandsFound": {
+    "defaultMessage": "No commands found matching \"{query}\""
+  },
+  "mentionPopover.noItemsFound": {
+    "defaultMessage": "No items found matching \"{query}\""
+  },
+  "mentionPopover.scanningFiles": {
+    "defaultMessage": "Scanning files..."
+  },
+  "messageCopyLink.copied": {
+    "defaultMessage": "Copied!"
+  },
+  "messageCopyLink.copy": {
+    "defaultMessage": "复制"
+  },
+  "messageQueue.cancel": {
+    "defaultMessage": "取消"
+  },
+  "messageQueue.cannotSendWhileEditing": {
+    "defaultMessage": "编辑时无法发送"
+  },
+  "messageQueue.clearAll": {
+    "defaultMessage": "全部清空"
+  },
+  "messageQueue.clickToEdit": {
+    "defaultMessage": "{content}（点击编辑）"
+  },
+  "messageQueue.collapseQueue": {
+    "defaultMessage": "收起队列"
+  },
+  "messageQueue.dragToReorder": {
+    "defaultMessage": "拖动消息以调整优先级"
+  },
+  "messageQueue.expandQueue": {
+    "defaultMessage": "展开队列"
+  },
+  "messageQueue.messageCount": {
+    "defaultMessage": "{count,plural,one{# 条消息 {status}} other{# 条消息 {status}}}"
+  },
+  "messageQueue.messageQueue": {
+    "defaultMessage": "消息队列"
+  },
+  "messageQueue.next": {
+    "defaultMessage": "下一条"
+  },
+  "messageQueue.paused": {
+    "defaultMessage": "已暂停"
+  },
+  "messageQueue.queuePaused": {
+    "defaultMessage": "队列已暂停"
+  },
+  "messageQueue.queuePausedCompact": {
+    "defaultMessage": "队列已暂停，点击“发送”或添加新消息即可继续。"
+  },
+  "messageQueue.queuePausedExpanded": {
+    "defaultMessage": "队列已因中断暂停。使用“立即发送”或添加新消息即可继续。"
+  },
+  "messageQueue.queued": {
+    "defaultMessage": "排队中"
+  },
+  "messageQueue.removeFromQueue": {
+    "defaultMessage": "从队列中移除此消息"
+  },
+  "messageQueue.save": {
+    "defaultMessage": "保存"
+  },
+  "messageQueue.sendNow": {
+    "defaultMessage": "立即发送这条消息"
+  },
+  "messageQueue.stopAndSend": {
+    "defaultMessage": "停止当前处理并立即发送这条消息"
+  },
+  "messageQueue.waiting": {
+    "defaultMessage": "等待中"
+  },
+  "microphoneSelector.chooseDescription": {
+    "defaultMessage": "Choose which microphone to use for dictation"
+  },
+  "microphoneSelector.grantAccess": {
+    "defaultMessage": "Grant Access"
+  },
+  "microphoneSelector.grantAccessDescription": {
+    "defaultMessage": "Grant access to see available microphones"
+  },
+  "microphoneSelector.microphone": {
+    "defaultMessage": "Microphone"
+  },
+  "microphoneSelector.microphoneLabel": {
+    "defaultMessage": "Microphone {index}"
+  },
+  "microphoneSelector.selectedMicrophone": {
+    "defaultMessage": "Selected Microphone"
+  },
+  "microphoneSelector.speakToTest": {
+    "defaultMessage": "Speak to test your microphone ({seconds}s)"
+  },
+  "microphoneSelector.stop": {
+    "defaultMessage": "停止"
+  },
+  "microphoneSelector.systemDefault": {
+    "defaultMessage": "System 默认"
+  },
+  "microphoneSelector.test": {
+    "defaultMessage": "Test"
+  },
+  "modeSelectionItem.autonomousDescription": {
+    "defaultMessage": "具备完整的文件修改能力，可自由编辑、创建和删除文件。"
+  },
+  "modeSelectionItem.autonomousLabel": {
+    "defaultMessage": "自主"
+  },
+  "modeSelectionItem.chatOnlyDescription": {
+    "defaultMessage": "仅与所选提供商对话，不使用工具或扩展。"
+  },
+  "modeSelectionItem.chatOnlyLabel": {
+    "defaultMessage": "仅聊天"
+  },
+  "modeSelectionItem.manualDescription": {
+    "defaultMessage": "所有工具、扩展和文件修改都需要人工批准"
+  },
+  "modeSelectionItem.manualLabel": {
+    "defaultMessage": "手动"
+  },
+  "modeSelectionItem.smartDescription": {
+    "defaultMessage": "根据风险等级智能判断哪些操作需要批准"
+  },
+  "modeSelectionItem.smartLabel": {
+    "defaultMessage": "智能"
+  },
+  "modelAndProviderContext.modelChangeFailed": {
+    "defaultMessage": "{provider}/{model} failed"
+  },
+  "modelAndProviderContext.modelChangedTitle": {
+    "defaultMessage": "模型 changed"
+  },
+  "modelAndProviderContext.selectModel": {
+    "defaultMessage": "Select 模型"
+  },
+  "modelAndProviderContext.switchModelSuccess": {
+    "defaultMessage": "Successfully switched models -- using {model} from {provider}"
+  },
+  "modelAndProviderContext.unknownProviderMsg": {
+    "defaultMessage": "Unknown provider in config -- please inspect your config.yaml"
+  },
+  "modelAndProviderContext.unknownProviderTitle": {
+    "defaultMessage": "提供商 name lookup"
+  },
+  "modelSettingsButtons.configureProviders": {
+    "defaultMessage": "配置 providers"
+  },
+  "modelSettingsButtons.switchModels": {
+    "defaultMessage": "Switch models"
+  },
+  "modelSettingsPanel.batchSize": {
+    "defaultMessage": "批处理大小"
+  },
+  "modelSettingsPanel.batchSizeDescription": {
+    "defaultMessage": "单次提示处理批量"
+  },
+  "modelSettingsPanel.contextAndGeneration": {
+    "defaultMessage": "上下文与生成"
+  },
+  "modelSettingsPanel.contextSize": {
+    "defaultMessage": "上下文大小"
+  },
+  "modelSettingsPanel.contextSizeDescription": {
+    "defaultMessage": "最大上下文窗口（0 = 使用模型默认值）"
+  },
+  "modelSettingsPanel.etaLearningRate": {
+    "defaultMessage": "Eta（学习率）"
+  },
+  "modelSettingsPanel.flashAttention": {
+    "defaultMessage": "Flash Attention"
+  },
+  "modelSettingsPanel.flashAttentionDescription": {
+    "defaultMessage": "启用 Flash Attention 优化"
+  },
+  "modelSettingsPanel.frequencyPenalty": {
+    "defaultMessage": "频率惩罚"
+  },
+  "modelSettingsPanel.frequencyPenaltyDescription": {
+    "defaultMessage": "0.0 = 关闭"
+  },
+  "modelSettingsPanel.gpuLayers": {
+    "defaultMessage": "GPU 层数"
+  },
+  "modelSettingsPanel.gpuLayersDescription": {
+    "defaultMessage": "卸载到 GPU 的层数"
+  },
+  "modelSettingsPanel.loadingSettings": {
+    "defaultMessage": "正在加载设置..."
+  },
+  "modelSettingsPanel.lockModelInRam": {
+    "defaultMessage": "将模型锁定在内存中（mlock）"
+  },
+  "modelSettingsPanel.lockModelInRamDescription": {
+    "defaultMessage": "防止模型被换出到磁盘"
+  },
+  "modelSettingsPanel.maxOutputTokens": {
+    "defaultMessage": "最大输出 token 数"
+  },
+  "modelSettingsPanel.maxOutputTokensDescription": {
+    "defaultMessage": "限制生成的 token 数"
+  },
+  "modelSettingsPanel.minP": {
+    "defaultMessage": "最小 P"
+  },
+  "modelSettingsPanel.nativeToolCalling": {
+    "defaultMessage": "原生工具调用"
+  },
+  "modelSettingsPanel.nativeToolCallingDescription": {
+    "defaultMessage": "使用模型内置的工具调用格式，而不是 shell 命令模拟器。适用于能够稳定支持工具调用的大模型。"
+  },
+  "modelSettingsPanel.performance": {
+    "defaultMessage": "性能"
+  },
+  "modelSettingsPanel.presencePenalty": {
+    "defaultMessage": "存在惩罚"
+  },
+  "modelSettingsPanel.presencePenaltyDescription": {
+    "defaultMessage": "0.0 = 关闭"
+  },
+  "modelSettingsPanel.repeatPenalty": {
+    "defaultMessage": "重复惩罚"
+  },
+  "modelSettingsPanel.repeatPenaltyDescription": {
+    "defaultMessage": "1.0 = 关闭"
+  },
+  "modelSettingsPanel.repeatWindow": {
+    "defaultMessage": "重复窗口"
+  },
+  "modelSettingsPanel.repeatWindowDescription": {
+    "defaultMessage": "向前回看 token 数"
+  },
+  "modelSettingsPanel.repetitionPenalty": {
+    "defaultMessage": "重复惩罚系数"
+  },
+  "modelSettingsPanel.reset": {
+    "defaultMessage": "重置"
+  },
+  "modelSettingsPanel.resetToDefaults": {
+    "defaultMessage": "恢复默认"
+  },
+  "modelSettingsPanel.samplingStrategy": {
+    "defaultMessage": "采样策略"
+  },
+  "modelSettingsPanel.saving": {
+    "defaultMessage": "正在保存..."
+  },
+  "modelSettingsPanel.seed": {
+    "defaultMessage": "随机种子"
+  },
+  "modelSettingsPanel.tauTargetEntropy": {
+    "defaultMessage": "Tau（目标熵）"
+  },
+  "modelSettingsPanel.temperature": {
+    "defaultMessage": "温度"
+  },
+  "modelSettingsPanel.threads": {
+    "defaultMessage": "线程数"
+  },
+  "modelSettingsPanel.threadsDescription": {
+    "defaultMessage": "用于生成的 CPU 线程数"
+  },
+  "modelSettingsPanel.toolCalling": {
+    "defaultMessage": "工具调用"
+  },
+  "modelSettingsPanel.topK": {
+    "defaultMessage": "Top K"
+  },
+  "modelSettingsPanel.topP": {
+    "defaultMessage": "Top P"
+  },
+  "modelsBottomBar.changeModel": {
+    "defaultMessage": "Change 模型"
+  },
+  "modelsBottomBar.currentModel": {
+    "defaultMessage": "Current model"
+  },
+  "modelsBottomBar.loadingModel": {
+    "defaultMessage": "加载中 model..."
+  },
+  "modelsBottomBar.localModelSettings": {
+    "defaultMessage": "Local 模型 设置"
+  },
+  "modelsBottomBar.localModelSettingsTitle": {
+    "defaultMessage": "Local 模型 设置 — {model名称}"
+  },
+  "modelsBottomBar.selectModel": {
+    "defaultMessage": "Select 模型"
+  },
+  "modelsSection.resetDescription": {
+    "defaultMessage": "Clear your selected model and provider settings to start fresh"
+  },
+  "modelsSection.resetTitle": {
+    "defaultMessage": "Reset 提供商 and 模型"
+  },
+  "navigationCustomization.dragInstructions": {
+    "defaultMessage": "Drag to reorder, click the eye icon to show/hide items"
+  },
+  "navigationCustomization.hideItem": {
+    "defaultMessage": "Hide item"
+  },
+  "navigationCustomization.itemApps": {
+    "defaultMessage": "Apps"
+  },
+  "navigationCustomization.itemChat": {
+    "defaultMessage": "聊天"
+  },
+  "navigationCustomization.itemExtensions": {
+    "defaultMessage": "扩展"
+  },
+  "navigationCustomization.itemHome": {
+    "defaultMessage": "首页"
+  },
+  "navigationCustomization.itemRecipes": {
+    "defaultMessage": "配方"
+  },
+  "navigationCustomization.itemScheduler": {
+    "defaultMessage": "计划任务r"
+  },
+  "navigationCustomization.itemSettings": {
+    "defaultMessage": "设置"
+  },
+  "navigationCustomization.resetToDefaults": {
+    "defaultMessage": "Reset to defaults"
+  },
+  "navigationCustomization.showItem": {
+    "defaultMessage": "Show item"
+  },
+  "navigationModeSelector.overlayDescription": {
+    "defaultMessage": "Full-screen overlay"
+  },
+  "navigationModeSelector.overlayLabel": {
+    "defaultMessage": "Overlay"
+  },
+  "navigationModeSelector.pushDescription": {
+    "defaultMessage": "Navigation pushes content"
+  },
+  "navigationModeSelector.pushLabel": {
+    "defaultMessage": "Push"
+  },
+  "navigationPositionSelector.bottomLabel": {
+    "defaultMessage": "Bottom"
+  },
+  "navigationPositionSelector.leftLabel": {
+    "defaultMessage": "Left"
+  },
+  "navigationPositionSelector.rightLabel": {
+    "defaultMessage": "Right"
+  },
+  "navigationPositionSelector.topLabel": {
+    "defaultMessage": "Top"
+  },
+  "navigationStyleSelector.listDescription": {
+    "defaultMessage": "Classic condensed view"
+  },
+  "navigationStyleSelector.listLabel": {
+    "defaultMessage": "List"
+  },
+  "navigationStyleSelector.tileDescription": {
+    "defaultMessage": "Enlarged tile view"
+  },
+  "navigationStyleSelector.tileLabel": {
+    "defaultMessage": "Tile"
+  },
+  "onboardingGuard.checkProviderErrorDescription": {
+    "defaultMessage": "The server may be starting up or temporarily unavailable."
+  },
+  "onboardingGuard.checkProviderErrorTitle": {
+    "defaultMessage": "Unable to connect to Goose server"
+  },
+  "onboardingGuard.retry": {
+    "defaultMessage": "重试"
+  },
+  "onboardingGuard.welcomeDescription": {
+    "defaultMessage": "Your local AI agent. Connect an AI model provider to get started."
+  },
+  "onboardingGuard.welcomeTitle": {
+    "defaultMessage": "Welcome to goose"
+  },
+  "onboardingSuccess.allSet": {
+    "defaultMessage": "一切就绪，可以开始使用 Goose 了。"
+  },
+  "onboardingSuccess.connectedTo": {
+    "defaultMessage": "已连接到 {providerName}"
+  },
+  "onboardingSuccess.getStarted": {
+    "defaultMessage": "开始使用"
+  },
+  "onboardingSuccess.learnMore": {
+    "defaultMessage": "了解更多"
+  },
+  "onboardingSuccess.localModelReady": {
+    "defaultMessage": "本地模型已就绪"
+  },
+  "onboardingSuccess.privacyDescription": {
+    "defaultMessage": "匿名使用数据有助于改进 Goose。我们绝不会收集你的对话、代码或个人数据。"
+  },
+  "onboardingSuccess.privacyTitle": {
+    "defaultMessage": "隐私"
+  },
+  "onboardingSuccess.shareUsageData": {
+    "defaultMessage": "分享匿名使用数据"
+  },
+  "parameterInput.defaultValue": {
+    "defaultMessage": "默认值"
+  },
+  "parameterInput.defaultValuePlaceholder": {
+    "defaultMessage": "输入默认值"
+  },
+  "parameterInput.deleteParameter": {
+    "defaultMessage": "删除参数：{key}"
+  },
+  "parameterInput.description": {
+    "defaultMessage": "描述"
+  },
+  "parameterInput.descriptionHelp": {
+    "defaultMessage": "这是最终用户会看到的提示信息。"
+  },
+  "parameterInput.descriptionPlaceholder": {
+    "defaultMessage": "例如：“输入新组件的名称”"
+  },
+  "parameterInput.inputType": {
+    "defaultMessage": "输入类型"
+  },
+  "parameterInput.optional": {
+    "defaultMessage": "可选"
+  },
+  "parameterInput.optionsHelp": {
+    "defaultMessage": "每行输入一个选项。这些选项会显示在下拉列表中。"
+  },
+  "parameterInput.optionsLabel": {
+    "defaultMessage": "选项（每行一个）"
+  },
+  "parameterInput.optionsPlaceholder": {
+    "defaultMessage": "选项 1\n选项 2\n选项 3"
+  },
+  "parameterInput.required": {
+    "defaultMessage": "必填"
+  },
+  "parameterInput.requirement": {
+    "defaultMessage": "是否必填"
+  },
+  "parameterInput.typeBoolean": {
+    "defaultMessage": "布尔值"
+  },
+  "parameterInput.typeNumber": {
+    "defaultMessage": "数字"
+  },
+  "parameterInput.typeSelect": {
+    "defaultMessage": "选择"
+  },
+  "parameterInput.typeString": {
+    "defaultMessage": "文本"
+  },
+  "parameterInput.unused": {
+    "defaultMessage": "未使用"
+  },
+  "parameterInput.unusedWarningTitle": {
+    "defaultMessage": "该参数未在说明或提示词中使用。它仍可手动输入，但可能并不需要。"
+  },
+  "parameterInputModal.backToForm": {
+    "defaultMessage": "返回参数表单"
+  },
+  "parameterInputModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "parameterInputModal.cancelRecipeSetup": {
+    "defaultMessage": "取消配方设置"
+  },
+  "parameterInputModal.enterValue": {
+    "defaultMessage": "输入 {key} 的值..."
+  },
+  "parameterInputModal.false": {
+    "defaultMessage": "否"
+  },
+  "parameterInputModal.recipeParameters": {
+    "defaultMessage": "配方参数"
+  },
+  "parameterInputModal.select": {
+    "defaultMessage": "请选择..."
+  },
+  "parameterInputModal.selectOption": {
+    "defaultMessage": "选择一个选项..."
+  },
+  "parameterInputModal.startNewChat": {
+    "defaultMessage": "开始新聊天（不使用配方）"
+  },
+  "parameterInputModal.startRecipe": {
+    "defaultMessage": "启动配方"
+  },
+  "parameterInputModal.true": {
+    "defaultMessage": "是"
+  },
+  "parameterInputModal.whatToDo": {
+    "defaultMessage": "你想怎么做？"
+  },
+  "permissionModal.alwaysAllow": {
+    "defaultMessage": "Always allow"
+  },
+  "permissionModal.askBefore": {
+    "defaultMessage": "Ask before"
+  },
+  "permissionModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "permissionModal.close": {
+    "defaultMessage": "关闭"
+  },
+  "permissionModal.failedToLoadTools": {
+    "defaultMessage": "失败 to load tools"
+  },
+  "permissionModal.failedToLoadToolsDescription": {
+    "defaultMessage": "Could not load tools for this extension. The extension may not be loaded in the current session."
+  },
+  "permissionModal.neverAllow": {
+    "defaultMessage": "Never allow"
+  },
+  "permissionModal.noActiveSession": {
+    "defaultMessage": "否 active session"
+  },
+  "permissionModal.noActiveSessionDescription": {
+    "defaultMessage": "Start a chat session first to configure tool permissions for this extension. Tool permissions are loaded from the active session's extensions."
+  },
+  "permissionModal.noToolsAvailable": {
+    "defaultMessage": "No tools available for this extension."
+  },
+  "permissionModal.saveChanges": {
+    "defaultMessage": "保存 Changes"
+  },
+  "permissionRulesModal.description": {
+    "defaultMessage": "配置 tool permissions for extensions to control how they interact with your system."
+  },
+  "permissionRulesModal.extensionRules": {
+    "defaultMessage": "扩展 rules"
+  },
+  "permissionRulesModal.title": {
+    "defaultMessage": "Permission Rules"
+  },
+  "permissionSetting.extensionRules": {
+    "defaultMessage": "扩展 rules"
+  },
+  "permissionSetting.permissionRules": {
+    "defaultMessage": "Permission Rules"
+  },
+  "permissionSetting.permissionRulesDescription": {
+    "defaultMessage": "Hidden instructions that will be passed to the provider to help direct and add context to your responses."
+  },
+  "popularChatTopics.governmentForms": {
+    "defaultMessage": "Describe in detail how various forms of government works and rank each by units of geese"
+  },
+  "popularChatTopics.heading": {
+    "defaultMessage": "Popular chat topics"
+  },
+  "popularChatTopics.organizePhotos": {
+    "defaultMessage": "Organize the photos on my desktop into neat little folders by subject matter"
+  },
+  "popularChatTopics.start": {
+    "defaultMessage": "Start"
+  },
+  "popularChatTopics.tamagotchiGame": {
+    "defaultMessage": "Develop a tamagotchi game that lives on my computer and follows a pixelated styling"
+  },
+  "privacyInfoModal.collectErrors": {
+    "defaultMessage": "错误 types (e.g., \"rate_limit\", \"auth\" - no details)"
+  },
+  "privacyInfoModal.collectExtensions": {
+    "defaultMessage": "扩展 and tool usage counts (names only)"
+  },
+  "privacyInfoModal.collectOs": {
+    "defaultMessage": "Operating system, version, and architecture"
+  },
+  "privacyInfoModal.collectProvider": {
+    "defaultMessage": "提供商 and model used"
+  },
+  "privacyInfoModal.collectSession": {
+    "defaultMessage": "会话 metrics (duration, interaction count, token usage)"
+  },
+  "privacyInfoModal.collectVersion": {
+    "defaultMessage": "goose version and 安装 method"
+  },
+  "privacyInfoModal.description": {
+    "defaultMessage": "Anonymous usage data helps us understand how goose is used and identify areas for improvement."
+  },
+  "privacyInfoModal.neverCollect": {
+    "defaultMessage": "We never collect your conversations, code, tool arguments, error messages, or any personal data. You can change this setting anytime in 设置."
+  },
+  "privacyInfoModal.title": {
+    "defaultMessage": "Privacy details"
+  },
+  "privacyInfoModal.whatWeCollect": {
+    "defaultMessage": "What we collect:"
+  },
+  "progressiveMessageList.loadingMessages": {
+    "defaultMessage": "Loading messages... ({renderedCount}/{totalCount})"
+  },
+  "progressiveMessageList.searchHint": {
+    "defaultMessage": "Press Cmd/Ctrl+F to load all messages immediately for search"
+  },
+  "promptsSettings.allPromptsReset": {
+    "defaultMessage": "所有提示词已恢复默认"
+  },
+  "promptsSettings.backToList": {
+    "defaultMessage": "返回列表"
+  },
+  "promptsSettings.confirmReplaceWithDefault": {
+    "defaultMessage": "用默认内容替换当前内容吗？你的更改将会丢失。"
+  },
+  "promptsSettings.confirmResetAll": {
+    "defaultMessage": "确定要将所有提示词重置为默认值吗？此操作无法撤销。"
+  },
+  "promptsSettings.confirmResetOne": {
+    "defaultMessage": "确定要将此提示词重置为默认值吗？此操作无法撤销。"
+  },
+  "promptsSettings.confirmUnsavedBack": {
+    "defaultMessage": "你有未保存的更改。确定要返回吗？"
+  },
+  "promptsSettings.customized": {
+    "defaultMessage": "已自定义"
+  },
+  "promptsSettings.edit": {
+    "defaultMessage": "编辑"
+  },
+  "promptsSettings.editPromptTitle": {
+    "defaultMessage": "编辑: {name}"
+  },
+  "promptsSettings.editingLabel": {
+    "defaultMessage": "正在编辑：{name}"
+  },
+  "promptsSettings.enterPromptContent": {
+    "defaultMessage": "输入提示词内容..."
+  },
+  "promptsSettings.failedToLoadPrompt": {
+    "defaultMessage": "加载提示词失败"
+  },
+  "promptsSettings.failedToLoadPrompts": {
+    "defaultMessage": "加载提示词失败"
+  },
+  "promptsSettings.failedToResetPrompt": {
+    "defaultMessage": "重置提示词失败"
+  },
+  "promptsSettings.failedToResetPrompts": {
+    "defaultMessage": "重置提示词失败"
+  },
+  "promptsSettings.failedToSavePrompt": {
+    "defaultMessage": "保存提示词失败"
+  },
+  "promptsSettings.promptEditingDescription": {
+    "defaultMessage": "自定义 Goose 在不同上下文中的行为提示词。这些提示词使用 Jinja2 模板语法。修改模板变量时请谨慎，错误的变更可能导致功能失效。如有改进，欢迎分享给社区。"
+  },
+  "promptsSettings.promptEditingTitle": {
+    "defaultMessage": "提示词编辑"
+  },
+  "promptsSettings.promptResetToDefault": {
+    "defaultMessage": "提示词已恢复默认"
+  },
+  "promptsSettings.promptSaved": {
+    "defaultMessage": "提示词已保存"
+  },
+  "promptsSettings.resetAll": {
+    "defaultMessage": "全部重置"
+  },
+  "promptsSettings.resetToDefault": {
+    "defaultMessage": "恢复默认"
+  },
+  "promptsSettings.restoreDefault": {
+    "defaultMessage": "还原默认"
+  },
+  "promptsSettings.save": {
+    "defaultMessage": "保存"
+  },
+  "promptsSettings.templateTip": {
+    "defaultMessage": "像 {extensionsExample} 或 {forExample} 这样的模板变量会在运行时替换为实际值。请注意不要移除必需变量。"
+  },
+  "promptsSettings.unsavedChanges": {
+    "defaultMessage": "你有未保存的更改"
+  },
+  "providerCard.noMetadata": {
+    "defaultMessage": "提供商Card error: No metadata provided"
+  },
+  "providerCard.unknownProvider": {
+    "defaultMessage": "Unknown 提供商"
+  },
+  "providerCatalogPicker.anthropicCompatible": {
+    "defaultMessage": "Anthropic Compatible"
+  },
+  "providerCatalogPicker.apiFormat": {
+    "defaultMessage": "API Format"
+  },
+  "providerCatalogPicker.cancel": {
+    "defaultMessage": "取消"
+  },
+  "providerCatalogPicker.chooseProvider": {
+    "defaultMessage": "Choose 提供商"
+  },
+  "providerCatalogPicker.errorPrefix": {
+    "defaultMessage": "错误: {error}"
+  },
+  "providerCatalogPicker.loadingProviders": {
+    "defaultMessage": "加载中 providers..."
+  },
+  "providerCatalogPicker.modelsAvailable": {
+    "defaultMessage": "{count} models available"
+  },
+  "providerCatalogPicker.noProvidersAvailable": {
+    "defaultMessage": "否 providers available"
+  },
+  "providerCatalogPicker.noProvidersFound": {
+    "defaultMessage": "No providers found for \"{query}\""
+  },
+  "providerCatalogPicker.openaiCompatible": {
+    "defaultMessage": "打开AI Compatible"
+  },
+  "providerCatalogPicker.requiresEnvVar": {
+    "defaultMessage": "• Requires {envVar}"
+  },
+  "providerCatalogPicker.searchProviders": {
+    "defaultMessage": "搜索 providers..."
+  },
+  "providerCatalogPicker.selectFormatDescription": {
+    "defaultMessage": "Select an API format and provider. We'll auto-fill the configuration for you."
+  },
+  "providerConfigForm.browserWindowOpen": {
+    "defaultMessage": "A browser window will open for you to complete the login."
+  },
+  "providerConfigForm.configuring": {
+    "defaultMessage": "Configuring..."
+  },
+  "providerConfigForm.continue": {
+    "defaultMessage": "Continue"
+  },
+  "providerConfigForm.deviceCodeFlowHint": {
+    "defaultMessage": "A browser window will open and the verification code will be copied to your clipboard. Paste it in the browser to complete sign-in."
+  },
+  "providerConfigForm.noApiKey": {
+    "defaultMessage": "Don't have an API 密钥?"
+  },
+  "providerConfigForm.signInWith": {
+    "defaultMessage": "Sign in with {provider名称}"
+  },
+  "providerConfigForm.signingIn": {
+    "defaultMessage": "Signing in..."
+  },
+  "providerConfigurationModal.addApiKeyDescription": {
+    "defaultMessage": "添加此提供商所需的 API 密钥，以便接入 Goose"
+  },
+  "providerConfigurationModal.browserWindowHint": {
+    "defaultMessage": "系统会打开浏览器窗口，请在其中完成登录。"
+  },
+  "providerConfigurationModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "providerConfigurationModal.cannotDeleteActive": {
+    "defaultMessage": "当前正在使用该提供商，无法删除。请先切换到其他模型。"
+  },
+  "providerConfigurationModal.checkConfigAgain": {
+    "defaultMessage": "请重新检查配置后再使用此提供商。"
+  },
+  "providerConfigurationModal.close": {
+    "defaultMessage": "关闭"
+  },
+  "providerConfigurationModal.configureHeader": {
+    "defaultMessage": "配置 {providerName}"
+  },
+  "providerConfigurationModal.deleteConfigHeader": {
+    "defaultMessage": "删除 {providerName} 的配置"
+  },
+  "providerConfigurationModal.deleteConfirmation": {
+    "defaultMessage": "这会永久删除当前提供商配置。"
+  },
+  "providerConfigurationModal.deviceCodeFlowHint": {
+    "defaultMessage": "系统会打开浏览器窗口，并将验证码复制到剪贴板。请将其粘贴到浏览器中完成登录。"
+  },
+  "providerConfigurationModal.errorCheckingConfig": {
+    "defaultMessage": "检查该提供商配置时出错。"
+  },
+  "providerConfigurationModal.errorTitle": {
+    "defaultMessage": "错误"
+  },
+  "providerConfigurationModal.externalSetupIntro": {
+    "defaultMessage": "该提供商需要在 Goose 之外进行配置。请按照以下步骤操作："
+  },
+  "providerConfigurationModal.goBack": {
+    "defaultMessage": "返回"
+  },
+  "providerConfigurationModal.oauthLoginFailed": {
+    "defaultMessage": "OAuth 登录失败：{error}"
+  },
+  "providerConfigurationModal.oauthSignInDescription": {
+    "defaultMessage": "使用你的 {providerName} 账号登录以启用此提供商"
+  },
+  "providerConfigurationModal.parameterRequired": {
+    "defaultMessage": "{paramName} 为必填项"
+  },
+  "providerConfigurationModal.removeConfiguration": {
+    "defaultMessage": "删除配置"
+  },
+  "providerConfigurationModal.seeDocumentation": {
+    "defaultMessage": "更多详情请参阅 <link>文档</link>。"
+  },
+  "providerConfigurationModal.signInWith": {
+    "defaultMessage": "使用 {providerName} 登录"
+  },
+  "providerConfigurationModal.signingIn": {
+    "defaultMessage": "正在登录..."
+  },
+  "providerGrid.addProvider": {
+    "defaultMessage": "Add 提供商"
+  },
+  "providerGrid.addProviderTitle": {
+    "defaultMessage": "Add 提供商"
+  },
+  "providerGrid.chooseModel": {
+    "defaultMessage": "Choose 模型"
+  },
+  "providerGrid.configureProvider": {
+    "defaultMessage": "Configure 提供商"
+  },
+  "providerGrid.editProvider": {
+    "defaultMessage": "编辑 提供商"
+  },
+  "providerGrid.fromTemplateOrManual": {
+    "defaultMessage": "From template or manual setup"
+  },
+  "providerLogo.alt": {
+    "defaultMessage": "{provider名称} logo"
+  },
+  "providerSelector.addCustomProvider": {
+    "defaultMessage": "Add a custom provider"
+  },
+  "providerSelector.addCustomProviderTitle": {
+    "defaultMessage": "Add Custom 提供商"
+  },
+  "providerSelector.connectProvider": {
+    "defaultMessage": "Connect to a 提供商"
+  },
+  "providerSelector.connectProviderDescription": {
+    "defaultMessage": "Connect 打开AI, Anthropic, Google, etc"
+  },
+  "providerSelector.freeLocalDescription": {
+    "defaultMessage": "Use a local model or a provider with free credits"
+  },
+  "providerSelector.selectProvider": {
+    "defaultMessage": "Select a provider"
+  },
+  "providerSelector.useFreeLocal": {
+    "defaultMessage": "Use Free/Local 提供商s"
+  },
+  "providerSettings.configurationSettings": {
+    "defaultMessage": "提供商 配置 设置"
+  },
+  "providerSettings.loadingProviders": {
+    "defaultMessage": "加载中 providers..."
+  },
+  "providerSettings.onboardingDescription": {
+    "defaultMessage": "Select an AI model provider to get started with goose. You'll need to use API 密钥s generated by each provider which will be encrypted and stored locally. You can change your provider at any time in settings."
+  },
+  "providerSettings.otherProviders": {
+    "defaultMessage": "Other providers"
+  },
+  "providerSetupActions.cancel": {
+    "defaultMessage": "取消"
+  },
+  "providerSetupActions.cannotDeleteActive": {
+    "defaultMessage": "You cannot delete {provider名称} while it's currently in use. Please switch to a different model before deleting this provider."
+  },
+  "providerSetupActions.confirmDelete": {
+    "defaultMessage": "Confirm 删除"
+  },
+  "providerSetupActions.confirmDeleteMessage": {
+    "defaultMessage": "Are you sure you want to delete the configuration parameters for {provider名称}? This action cannot be undone."
+  },
+  "providerSetupActions.deleteProvider": {
+    "defaultMessage": "删除 提供商"
+  },
+  "providerSetupActions.enableProvider": {
+    "defaultMessage": "启用 提供商"
+  },
+  "providerSetupActions.ok": {
+    "defaultMessage": "Ok"
+  },
+  "providerSetupActions.submit": {
+    "defaultMessage": "Submit"
+  },
+  "recipeActivityEditor.activitiesDescription": {
+    "defaultMessage": "The top-line prompts and activity buttons that will display in the recipe chat window."
+  },
+  "recipeActivityEditor.activitiesLabel": {
+    "defaultMessage": "Activities"
+  },
+  "recipeActivityEditor.activityButtonsDescription": {
+    "defaultMessage": "Clickable buttons that will appear below the message to help users interact with your recipe."
+  },
+  "recipeActivityEditor.activityButtonsLabel": {
+    "defaultMessage": "Activity Buttons"
+  },
+  "recipeActivityEditor.addActivity": {
+    "defaultMessage": "Add activity"
+  },
+  "recipeActivityEditor.addNewActivityPlaceholder": {
+    "defaultMessage": "Add new activity..."
+  },
+  "recipeActivityEditor.messageDescription": {
+    "defaultMessage": "A formatted message that will appear at the top of the recipe. Supports markdown formatting."
+  },
+  "recipeActivityEditor.messageLabel": {
+    "defaultMessage": "Message"
+  },
+  "recipeActivityEditor.messagePlaceholder": {
+    "defaultMessage": "Enter a user facing introduction message for your recipe (supports **bold**, *italic*, `code`, etc.)"
+  },
+  "recipeExtensionSelector.description": {
+    "defaultMessage": "Select which extensions should be available when running this recipe. Leave empty to use default extensions."
+  },
+  "recipeExtensionSelector.extensionsSelected": {
+    "defaultMessage": "{count,plural,one{# extension selected} other{# extensions selected}}"
+  },
+  "recipeExtensionSelector.label": {
+    "defaultMessage": "扩展s (可选)"
+  },
+  "recipeExtensionSelector.noExtensionsAvailable": {
+    "defaultMessage": "否 extensions available"
+  },
+  "recipeExtensionSelector.noExtensionsFound": {
+    "defaultMessage": "否 extensions found"
+  },
+  "recipeExtensionSelector.searchPlaceholder": {
+    "defaultMessage": "搜索 extensions..."
+  },
+  "recipeFormFields.addParameter": {
+    "defaultMessage": "添加参数"
+  },
+  "recipeFormFields.advancedOptions": {
+    "defaultMessage": "高级选项"
+  },
+  "recipeFormFields.advancedOptionsHint": {
+    "defaultMessage": "活动、参数、模型、扩展、响应 Schema、子配方"
+  },
+  "recipeFormFields.descriptionLabel": {
+    "defaultMessage": "描述"
+  },
+  "recipeFormFields.descriptionPlaceholder": {
+    "defaultMessage": "简要描述此配方的用途"
+  },
+  "recipeFormFields.enterValueFor": {
+    "defaultMessage": "输入 {key} 的值"
+  },
+  "recipeFormFields.initialPrompt": {
+    "defaultMessage": "初始提示词"
+  },
+  "recipeFormFields.instructionsLabel": {
+    "defaultMessage": "说明"
+  },
+  "recipeFormFields.instructionsPlaceholder": {
+    "defaultMessage": "为 AI 提供的详细说明，对用户不可见"
+  },
+  "recipeFormFields.openEditor": {
+    "defaultMessage": "打开编辑器"
+  },
+  "recipeFormFields.parameterNamePlaceholder": {
+    "defaultMessage": "输入参数名..."
+  },
+  "recipeFormFields.parametersDescription": {
+    "defaultMessage": "会从 instructions / prompt / activities 中的 '{{parameter_name}}' 语法自动识别参数，你也可以在下方手动添加。"
+  },
+  "recipeFormFields.parametersLabel": {
+    "defaultMessage": "参数"
+  },
+  "recipeFormFields.promptOptionalHint": {
+    "defaultMessage": "（可选 - 说明或提示词至少填写一项）"
+  },
+  "recipeFormFields.promptPlaceholder": {
+    "defaultMessage": "配方启动时预填的提示词"
+  },
+  "recipeFormFields.responseJsonSchema": {
+    "defaultMessage": "响应 JSON Schema"
+  },
+  "recipeFormFields.responseJsonSchemaDescription": {
+    "defaultMessage": "使用 JSON Schema 格式定义 AI 响应的预期结构"
+  },
+  "recipeFormFields.templateVarHint": {
+    "defaultMessage": "使用 '{{parameter_name}}' 定义可在运行配方时填写的参数。"
+  },
+  "recipeFormFields.titleLabel": {
+    "defaultMessage": "标题"
+  },
+  "recipeFormFields.titlePlaceholder": {
+    "defaultMessage": "配方标题"
+  },
+  "recipeHeader.recipeLabel": {
+    "defaultMessage": "配方"
+  },
+  "recipeModelSelector.backToModelList": {
+    "defaultMessage": "返回 to model list"
+  },
+  "recipeModelSelector.enterCustomModel": {
+    "defaultMessage": "Enter custom model name"
+  },
+  "recipeModelSelector.enterModelNotListed": {
+    "defaultMessage": "Enter a model not listed..."
+  },
+  "recipeModelSelector.fetchError": {
+    "defaultMessage": "失败 to fetch models. Please try again later."
+  },
+  "recipeModelSelector.loadingModels": {
+    "defaultMessage": "加载中 models…"
+  },
+  "recipeModelSelector.modelHint": {
+    "defaultMessage": "Leave empty to use the default model for the selected provider"
+  },
+  "recipeModelSelector.modelLabel": {
+    "defaultMessage": "模型 (可选)"
+  },
+  "recipeModelSelector.providerHint": {
+    "defaultMessage": "Leave empty to use the default provider configured in settings"
+  },
+  "recipeModelSelector.providerLabel": {
+    "defaultMessage": "提供商 (可选)"
+  },
+  "recipeModelSelector.selectModel": {
+    "defaultMessage": "Select a model"
+  },
+  "recipeModelSelector.selectProvider": {
+    "defaultMessage": "Select provider"
+  },
+  "recipeModelSelector.useDefaultProvider": {
+    "defaultMessage": "Use default provider"
+  },
+  "recipeNameField.defaultLabel": {
+    "defaultMessage": "配方 名称"
+  },
+  "recipeNameField.formatHint": {
+    "defaultMessage": "Will be automatically formatted (lowercase, dashes for spaces)"
+  },
+  "recipeWarningModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "recipeWarningModal.descriptionLabel": {
+    "defaultMessage": "Description:"
+  },
+  "recipeWarningModal.firstTimeDescription": {
+    "defaultMessage": "You are about to execute a recipe that you haven't run before."
+  },
+  "recipeWarningModal.hiddenCharsWarning": {
+    "defaultMessage": "This recipe contains hidden characters that will be ignored for your safety, as they could be used for malicious purposes."
+  },
+  "recipeWarningModal.instructionsLabel": {
+    "defaultMessage": "Instructions:"
+  },
+  "recipeWarningModal.newRecipeWarningTitle": {
+    "defaultMessage": "⚠️ New 配方 警告"
+  },
+  "recipeWarningModal.recipePreview": {
+    "defaultMessage": "配方 Preview:"
+  },
+  "recipeWarningModal.securityWarningTitle": {
+    "defaultMessage": "⚠️ Security 警告"
+  },
+  "recipeWarningModal.titleLabel": {
+    "defaultMessage": "Title:"
+  },
+  "recipeWarningModal.trustAndExecute": {
+    "defaultMessage": "Trust and Execute"
+  },
+  "recipeWarningModal.trustSource": {
+    "defaultMessage": "Only proceed if you trust the source of this recipe."
+  },
+  "recipesView.addSchedule": {
+    "defaultMessage": "添加计划任务"
+  },
+  "recipesView.addSlashCommand": {
+    "defaultMessage": "添加斜杠命令"
+  },
+  "recipesView.adjustSearchTerms": {
+    "defaultMessage": "试着调整搜索词"
+  },
+  "recipesView.allFiles": {
+    "defaultMessage": "所有文件"
+  },
+  "recipesView.cancel": {
+    "defaultMessage": "取消"
+  },
+  "recipesView.copyDeeplink": {
+    "defaultMessage": "复制深链接"
+  },
+  "recipesView.copyDeeplinkFailedMsg": {
+    "defaultMessage": "复制深链接到剪贴板失败"
+  },
+  "recipesView.copyFailedTitle": {
+    "defaultMessage": "复制失败"
+  },
+  "recipesView.copyYaml": {
+    "defaultMessage": "复制 YAML"
+  },
+  "recipesView.copyYamlFailedMsg": {
+    "defaultMessage": "复制配方 YAML 到剪贴板失败"
+  },
+  "recipesView.createRecipe": {
+    "defaultMessage": "创建配方"
+  },
+  "recipesView.deeplinkCopiedMsg": {
+    "defaultMessage": "配方深链接已复制到剪贴板"
+  },
+  "recipesView.deeplinkCopiedTitle": {
+    "defaultMessage": "深链接已复制"
+  },
+  "recipesView.deleteRecipe": {
+    "defaultMessage": "删除配方"
+  },
+  "recipesView.deleteRecipeConfirm": {
+    "defaultMessage": "确定要删除“{title}”吗？"
+  },
+  "recipesView.deleteRecipeDetail": {
+    "defaultMessage": "配方文件将被删除。"
+  },
+  "recipesView.deleteRecipeTitle": {
+    "defaultMessage": "删除配方"
+  },
+  "recipesView.editRecipe": {
+    "defaultMessage": "编辑配方"
+  },
+  "recipesView.editSchedule": {
+    "defaultMessage": "编辑计划任务"
+  },
+  "recipesView.editSlashCommand": {
+    "defaultMessage": "编辑斜杠命令"
+  },
+  "recipesView.errorLoadingRecipes": {
+    "defaultMessage": "加载配方出错"
+  },
+  "recipesView.exportFailedMsg": {
+    "defaultMessage": "导出配方到文件失败"
+  },
+  "recipesView.exportFailedTitle": {
+    "defaultMessage": "导出失败"
+  },
+  "recipesView.exportRecipeDialogTitle": {
+    "defaultMessage": "导出配方"
+  },
+  "recipesView.exportToFile": {
+    "defaultMessage": "导出到文件"
+  },
+  "recipesView.noMatchingRecipes": {
+    "defaultMessage": "未找到匹配的配方"
+  },
+  "recipesView.noSavedRecipes": {
+    "defaultMessage": "暂无已保存配方"
+  },
+  "recipesView.noSavedRecipesDescription": {
+    "defaultMessage": "聊天中保存的配方会显示在这里。"
+  },
+  "recipesView.openInNewWindow": {
+    "defaultMessage": "在新窗口中打开"
+  },
+  "recipesView.recipeDeletedSuccess": {
+    "defaultMessage": "配方已删除"
+  },
+  "recipesView.recipeExportedMsg": {
+    "defaultMessage": "配方已保存到 {filePath}"
+  },
+  "recipesView.recipeExportedTitle": {
+    "defaultMessage": "配方已导出"
+  },
+  "recipesView.recipesDescription": {
+    "defaultMessage": "查看并管理已保存的配方，以便使用预设配置快速开始新会话。按 {shortcut} 可搜索。"
+  },
+  "recipesView.recipesTitle": {
+    "defaultMessage": "配方"
+  },
+  "recipesView.remove": {
+    "defaultMessage": "移除"
+  },
+  "recipesView.removeSchedule": {
+    "defaultMessage": "Remove 计划任务"
+  },
+  "recipesView.runs": {
+    "defaultMessage": "按 {schedule} 运行"
+  },
+  "recipesView.save": {
+    "defaultMessage": "保存"
+  },
+  "recipesView.scheduleDialogTitle": {
+    "defaultMessage": "{action} 计划任务"
+  },
+  "recipesView.scheduleRemovedMsg": {
+    "defaultMessage": "配方将不再自动运行"
+  },
+  "recipesView.scheduleRemovedTitle": {
+    "defaultMessage": "计划任务已移除"
+  },
+  "recipesView.scheduleSavedMsg": {
+    "defaultMessage": "配方将按 {schedule} 运行"
+  },
+  "recipesView.scheduleSavedTitle": {
+    "defaultMessage": "计划任务已保存"
+  },
+  "recipesView.searchRecipesPlaceholder": {
+    "defaultMessage": "搜索配方..."
+  },
+  "recipesView.shareRecipe": {
+    "defaultMessage": "分享配方"
+  },
+  "recipesView.slashCommandDescription": {
+    "defaultMessage": "设置一个斜杠命令，以便在任意聊天中快速运行此配方"
+  },
+  "recipesView.slashCommandPlaceholder": {
+    "defaultMessage": "命令名称"
+  },
+  "recipesView.slashCommandRemovedMsg": {
+    "defaultMessage": "配方的斜杠命令已移除"
+  },
+  "recipesView.slashCommandRemovedTitle": {
+    "defaultMessage": "斜杠命令已移除"
+  },
+  "recipesView.slashCommandSavedMsg": {
+    "defaultMessage": "使用 /{command} 运行此配方"
+  },
+  "recipesView.slashCommandSavedTitle": {
+    "defaultMessage": "斜杠命令已保存"
+  },
+  "recipesView.slashCommandTitle": {
+    "defaultMessage": "斜杠命令"
+  },
+  "recipesView.slashCommandUsageHint": {
+    "defaultMessage": "在任意聊天中输入 /{command} 运行此配方"
+  },
+  "recipesView.tryAgain": {
+    "defaultMessage": "重试"
+  },
+  "recipesView.useRecipe": {
+    "defaultMessage": "使用配方"
+  },
+  "recipesView.yamlCopiedMsg": {
+    "defaultMessage": "配方 YAML 已复制到剪贴板"
+  },
+  "recipesView.yamlCopiedTitle": {
+    "defaultMessage": "YAML 已复制"
+  },
+  "recipesView.yamlFiles": {
+    "defaultMessage": "YAML 文件"
+  },
+  "resetProviderSection.resetButton": {
+    "defaultMessage": "Reset 提供商 and 模型"
+  },
+  "resetProviderSection.resetDescription": {
+    "defaultMessage": "This will clear your selected model and provider settings. If no defaults are available, you'll be taken to the welcome screen to set them up again."
+  },
+  "responseStyle.conciseDescription": {
+    "defaultMessage": "Tool calls are by default closed and only show the tool used"
+  },
+  "responseStyle.conciseLabel": {
+    "defaultMessage": "Concise"
+  },
+  "responseStyle.detailedDescription": {
+    "defaultMessage": "Tool calls are by default shown open to expose details"
+  },
+  "responseStyle.detailedLabel": {
+    "defaultMessage": "Detailed"
+  },
+  "scheduleDetailView.actions": {
+    "defaultMessage": "Actions"
+  },
+  "scheduleDetailView.cannotModifyRunning": {
+    "defaultMessage": "Cannot trigger or modify a schedule while it's already running."
+  },
+  "scheduleDetailView.created": {
+    "defaultMessage": "创建d: {date}"
+  },
+  "scheduleDetailView.cronExpression": {
+    "defaultMessage": "Cron Expression:"
+  },
+  "scheduleDetailView.currentSession": {
+    "defaultMessage": "Current 会话:"
+  },
+  "scheduleDetailView.currentlyRunning": {
+    "defaultMessage": "Currently 运行ning"
+  },
+  "scheduleDetailView.dir": {
+    "defaultMessage": "Dir: {path}"
+  },
+  "scheduleDetailView.editSchedule": {
+    "defaultMessage": "编辑 计划任务"
+  },
+  "scheduleDetailView.errorPrefix": {
+    "defaultMessage": "错误: {error}"
+  },
+  "scheduleDetailView.failedToLoadSession": {
+    "defaultMessage": "失败 to load session"
+  },
+  "scheduleDetailView.idLabel": {
+    "defaultMessage": "ID:"
+  },
+  "scheduleDetailView.inspectJobError": {
+    "defaultMessage": "Inspect Job 错误"
+  },
+  "scheduleDetailView.inspectNoInfo": {
+    "defaultMessage": "No detailed information available"
+  },
+  "scheduleDetailView.inspectRunningJob": {
+    "defaultMessage": "Inspect 运行ning Job"
+  },
+  "scheduleDetailView.jobCancelled": {
+    "defaultMessage": "Job 取消led"
+  },
+  "scheduleDetailView.jobCancelledMsg": {
+    "defaultMessage": "The job was cancelled while starting up."
+  },
+  "scheduleDetailView.jobInspection": {
+    "defaultMessage": "Job Inspection"
+  },
+  "scheduleDetailView.jobKilled": {
+    "defaultMessage": "Job Killed"
+  },
+  "scheduleDetailView.killJobError": {
+    "defaultMessage": "Kill Job 错误"
+  },
+  "scheduleDetailView.killRunningJob": {
+    "defaultMessage": "Kill 运行ning Job"
+  },
+  "scheduleDetailView.lastRun": {
+    "defaultMessage": "Last 运行:"
+  },
+  "scheduleDetailView.loadingSchedule": {
+    "defaultMessage": "加载中 schedule..."
+  },
+  "scheduleDetailView.loadingSessions": {
+    "defaultMessage": "加载中 sessions..."
+  },
+  "scheduleDetailView.messages": {
+    "defaultMessage": "Messages: {count}"
+  },
+  "scheduleDetailView.newSession": {
+    "defaultMessage": "New session: {sessionId}"
+  },
+  "scheduleDetailView.noScheduleId": {
+    "defaultMessage": "No schedule ID provided. Return to schedules list."
+  },
+  "scheduleDetailView.noSessions": {
+    "defaultMessage": "No sessions found for this schedule."
+  },
+  "scheduleDetailView.pauseSchedule": {
+    "defaultMessage": "Pause 计划任务"
+  },
+  "scheduleDetailView.pauseUnpauseError": {
+    "defaultMessage": "Pause/Unpause 错误"
+  },
+  "scheduleDetailView.paused": {
+    "defaultMessage": "Paused"
+  },
+  "scheduleDetailView.pausedMsg": {
+    "defaultMessage": "Paused \"{id}\""
+  },
+  "scheduleDetailView.pausedWarning": {
+    "defaultMessage": "This schedule is paused and will not run automatically. Use \"运行 Schedule Now\" to trigger it manually or unpause to resume automatic execution."
+  },
+  "scheduleDetailView.processStarted": {
+    "defaultMessage": "Process Started:"
+  },
+  "scheduleDetailView.recentSessions": {
+    "defaultMessage": "Recent 会话s"
+  },
+  "scheduleDetailView.recipeSource": {
+    "defaultMessage": "配方 Source:"
+  },
+  "scheduleDetailView.runScheduleError": {
+    "defaultMessage": "Run 计划任务 错误"
+  },
+  "scheduleDetailView.runScheduleNow": {
+    "defaultMessage": "Run 计划任务 否w"
+  },
+  "scheduleDetailView.scheduleDetails": {
+    "defaultMessage": "计划任务 Details"
+  },
+  "scheduleDetailView.scheduleInformation": {
+    "defaultMessage": "计划任务 Information"
+  },
+  "scheduleDetailView.scheduleLabel": {
+    "defaultMessage": "计划任务:"
+  },
+  "scheduleDetailView.scheduleNotFound": {
+    "defaultMessage": "计划任务 否t Found"
+  },
+  "scheduleDetailView.scheduleNotFoundError": {
+    "defaultMessage": "计划任务 not found"
+  },
+  "scheduleDetailView.schedulePaused": {
+    "defaultMessage": "计划任务 Paused"
+  },
+  "scheduleDetailView.scheduleTriggered": {
+    "defaultMessage": "计划任务 Triggered"
+  },
+  "scheduleDetailView.scheduleUnpaused": {
+    "defaultMessage": "计划任务 Unpaused"
+  },
+  "scheduleDetailView.scheduleUpdated": {
+    "defaultMessage": "Schedule 更新d"
+  },
+  "scheduleDetailView.sessionId": {
+    "defaultMessage": "会话 ID: {id}"
+  },
+  "scheduleDetailView.tokens": {
+    "defaultMessage": "Tokens: {count}"
+  },
+  "scheduleDetailView.unpauseSchedule": {
+    "defaultMessage": "Unpause 计划任务"
+  },
+  "scheduleDetailView.unpausedMsg": {
+    "defaultMessage": "Unpaused \"{id}\""
+  },
+  "scheduleDetailView.updateScheduleError": {
+    "defaultMessage": "更新 计划任务 错误"
+  },
+  "scheduleDetailView.updatedMsg": {
+    "defaultMessage": "更新d \"{id}\""
+  },
+  "scheduleDetailView.viewingScheduleId": {
+    "defaultMessage": "查看ing Schedule ID: {id}"
+  },
+  "scheduleModal.browseYaml": {
+    "defaultMessage": "Browse for YAML file..."
+  },
+  "scheduleModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "scheduleModal.createNewSchedule": {
+    "defaultMessage": "创建 New 计划任务"
+  },
+  "scheduleModal.createSchedule": {
+    "defaultMessage": "创建 计划任务"
+  },
+  "scheduleModal.creating": {
+    "defaultMessage": "Creating..."
+  },
+  "scheduleModal.deepLink": {
+    "defaultMessage": "Deep link"
+  },
+  "scheduleModal.deepLinkPlaceholder": {
+    "defaultMessage": "Paste goose://recipe link here..."
+  },
+  "scheduleModal.editSchedule": {
+    "defaultMessage": "编辑 计划任务"
+  },
+  "scheduleModal.failedParseRecipe": {
+    "defaultMessage": "失败 to parse recipe from file."
+  },
+  "scheduleModal.failedReadFile": {
+    "defaultMessage": "失败 to read the selected file."
+  },
+  "scheduleModal.invalidDeepLink": {
+    "defaultMessage": "Invalid deep link. Please use a goose://recipe link."
+  },
+  "scheduleModal.invalidFileType": {
+    "defaultMessage": "Invalid file type: Please select a YAML file (.yaml or .yml)"
+  },
+  "scheduleModal.nameLabel": {
+    "defaultMessage": "名称:"
+  },
+  "scheduleModal.namePlaceholder": {
+    "defaultMessage": "e.g., daily-summary-job"
+  },
+  "scheduleModal.provideValidRecipe": {
+    "defaultMessage": "Please provide a valid recipe source."
+  },
+  "scheduleModal.recipeDescription": {
+    "defaultMessage": "Description: {description}"
+  },
+  "scheduleModal.recipeParsed": {
+    "defaultMessage": "配方 parsed successfully"
+  },
+  "scheduleModal.recipeTitle": {
+    "defaultMessage": "Title: {title}"
+  },
+  "scheduleModal.scheduleIdRequired": {
+    "defaultMessage": "计划任务 ID is required."
+  },
+  "scheduleModal.scheduleLabel": {
+    "defaultMessage": "计划任务:"
+  },
+  "scheduleModal.selected": {
+    "defaultMessage": "Selected: {path}"
+  },
+  "scheduleModal.sourceLabel": {
+    "defaultMessage": "Source:"
+  },
+  "scheduleModal.updateSchedule": {
+    "defaultMessage": "更新 计划任务"
+  },
+  "scheduleModal.updating": {
+    "defaultMessage": "Updating..."
+  },
+  "scheduleModal.yaml": {
+    "defaultMessage": "YAML"
+  },
+  "schedulesView.confirmDelete": {
+    "defaultMessage": "Are you sure you want to delete schedule \"{id}\"?"
+  },
+  "schedulesView.createSchedule": {
+    "defaultMessage": "创建 计划任务"
+  },
+  "schedulesView.description": {
+    "defaultMessage": "创建 and manage scheduled tasks to run recipes automatically at specified times."
+  },
+  "schedulesView.edit": {
+    "defaultMessage": "编辑"
+  },
+  "schedulesView.errorPrefix": {
+    "defaultMessage": "错误: {error}"
+  },
+  "schedulesView.inspect": {
+    "defaultMessage": "Inspect"
+  },
+  "schedulesView.inspectError": {
+    "defaultMessage": "Inspect Job 错误"
+  },
+  "schedulesView.inspectNoInfo": {
+    "defaultMessage": "No detailed information available for this job"
+  },
+  "schedulesView.jobInspection": {
+    "defaultMessage": "Job Inspection"
+  },
+  "schedulesView.jobKilled": {
+    "defaultMessage": "Job Killed"
+  },
+  "schedulesView.kill": {
+    "defaultMessage": "Kill"
+  },
+  "schedulesView.killError": {
+    "defaultMessage": "Kill Job 错误"
+  },
+  "schedulesView.lastRun": {
+    "defaultMessage": "Last run: {date}"
+  },
+  "schedulesView.noSchedules": {
+    "defaultMessage": "否 schedules yet"
+  },
+  "schedulesView.pause": {
+    "defaultMessage": "Pause"
+  },
+  "schedulesView.pauseError": {
+    "defaultMessage": "Pause 计划任务 错误"
+  },
+  "schedulesView.paused": {
+    "defaultMessage": "Paused"
+  },
+  "schedulesView.refresh": {
+    "defaultMessage": "Refresh"
+  },
+  "schedulesView.refreshing": {
+    "defaultMessage": "Refreshing..."
+  },
+  "schedulesView.resume": {
+    "defaultMessage": "Resume"
+  },
+  "schedulesView.running": {
+    "defaultMessage": "运行ning"
+  },
+  "schedulesView.schedulePaused": {
+    "defaultMessage": "计划任务 Paused"
+  },
+  "schedulesView.schedulePausedMsg": {
+    "defaultMessage": "Successfully paused schedule \"{id}\""
+  },
+  "schedulesView.scheduleUnpaused": {
+    "defaultMessage": "计划任务 Unpaused"
+  },
+  "schedulesView.scheduleUnpausedMsg": {
+    "defaultMessage": "Successfully unpaused schedule \"{id}\""
+  },
+  "schedulesView.scheduleUpdated": {
+    "defaultMessage": "Schedule 更新d"
+  },
+  "schedulesView.scheduleUpdatedMsg": {
+    "defaultMessage": "Successfully updated schedule \"{id}\""
+  },
+  "schedulesView.scheduler": {
+    "defaultMessage": "计划任务r"
+  },
+  "schedulesView.unpauseError": {
+    "defaultMessage": "Unpause 计划任务 错误"
+  },
+  "searchBar.caseSensitive": {
+    "defaultMessage": "Case Sensitive"
+  },
+  "searchBar.close": {
+    "defaultMessage": "关闭 ({shortcut})"
+  },
+  "searchBar.next": {
+    "defaultMessage": "Next ({shortcut})"
+  },
+  "searchBar.placeholder": {
+    "defaultMessage": "搜索 conversation..."
+  },
+  "searchBar.previous": {
+    "defaultMessage": "Previous ({shortcut})"
+  },
+  "secureStorageNotice.defaultMessage": {
+    "defaultMessage": "Keys are stored securely in the keychain"
+  },
+  "securityToggle.apiTokenDescription": {
+    "defaultMessage": "Authentication token for the classification service"
+  },
+  "securityToggle.apiTokenOptional": {
+    "defaultMessage": "API Token (可选)"
+  },
+  "securityToggle.classificationEndpoint": {
+    "defaultMessage": "Classification Endpoint"
+  },
+  "securityToggle.classificationEndpointDescription": {
+    "defaultMessage": "Enter the full URL for your classification service"
+  },
+  "securityToggle.commandClassifierActive": {
+    "defaultMessage": "Command classifier active (auto-configured from environment)"
+  },
+  "securityToggle.commandEndpointDescription": {
+    "defaultMessage": "Enter the full URL for your command injection classification service"
+  },
+  "securityToggle.commandInjectionDescription": {
+    "defaultMessage": "Use ML models to detect malicious shell commands"
+  },
+  "securityToggle.detectionModel": {
+    "defaultMessage": "Detection 模型"
+  },
+  "securityToggle.detectionModelDescription": {
+    "defaultMessage": "Select which ML model to use for prompt injection detection"
+  },
+  "securityToggle.detectionThreshold": {
+    "defaultMessage": "Detection Threshold"
+  },
+  "securityToggle.enableCommandInjection": {
+    "defaultMessage": "Enable Command Injection ML Detection"
+  },
+  "securityToggle.enablePromptInjection": {
+    "defaultMessage": "Enable Prompt Injection Detection"
+  },
+  "securityToggle.enablePromptInjectionMl": {
+    "defaultMessage": "Enable Prompt Injection ML Detection"
+  },
+  "securityToggle.mlEndpointDescription": {
+    "defaultMessage": "Enter the full URL for your ML classification service (including model identifier)"
+  },
+  "securityToggle.mlTokenDescription": {
+    "defaultMessage": "Authentication token for the ML service (e.g., HuggingFace token)"
+  },
+  "securityToggle.promptInjectionDescription": {
+    "defaultMessage": "Detect and prevent potential prompt injection attacks"
+  },
+  "securityToggle.promptInjectionMlDescription": {
+    "defaultMessage": "Use ML models to detect potential prompt injection in your chat"
+  },
+  "securityToggle.thresholdDescription": {
+    "defaultMessage": "Higher values are more strict (0.01 = very lenient, 1.0 = maximum strict)"
+  },
+  "sessionHistory.cancel": {
+    "defaultMessage": "取消"
+  },
+  "sessionHistory.copy": {
+    "defaultMessage": "复制"
+  },
+  "sessionHistory.empty.description": {
+    "defaultMessage": "This session doesn't contain any messages"
+  },
+  "sessionHistory.empty.title": {
+    "defaultMessage": "否 messages found"
+  },
+  "sessionHistory.error.loading": {
+    "defaultMessage": "错误 Loading 会话 Details"
+  },
+  "sessionHistory.error.tryAgain": {
+    "defaultMessage": "Try Again"
+  },
+  "sessionHistory.loading": {
+    "defaultMessage": "Loading session details..."
+  },
+  "sessionHistory.resume": {
+    "defaultMessage": "Resume"
+  },
+  "sessionHistory.searchPlaceholder": {
+    "defaultMessage": "搜索 history..."
+  },
+  "sessionHistory.share": {
+    "defaultMessage": "Share"
+  },
+  "sessionHistory.shareModal.description": {
+    "defaultMessage": "Share this session link to give others a read only view of your goose chat."
+  },
+  "sessionHistory.shareModal.title": {
+    "defaultMessage": "Share 会话 (beta)"
+  },
+  "sessionHistory.shareTooltip": {
+    "defaultMessage": "To enable session sharing, go to <b>设置</b> > <b>会话</b> > <b>会话 Sharing</b>."
+  },
+  "sessionHistory.sharing": {
+    "defaultMessage": "Sharing..."
+  },
+  "sessionHistory.toast.copyFailed": {
+    "defaultMessage": "失败 to copy link to clipboard"
+  },
+  "sessionHistory.toast.launchFailed": {
+    "defaultMessage": "Could not launch session: {error}"
+  },
+  "sessionHistory.toast.shareFailed": {
+    "defaultMessage": "失败 to share session: {error}"
+  },
+  "sessionIndicators.error": {
+    "defaultMessage": "会话 encountered an error"
+  },
+  "sessionIndicators.newActivity": {
+    "defaultMessage": "Has new activity"
+  },
+  "sessionIndicators.streaming": {
+    "defaultMessage": "Streaming"
+  },
+  "sessionItem.messageCount": {
+    "defaultMessage": "{count} messages"
+  },
+  "sessionSharingSection.alreadyConfigured": {
+    "defaultMessage": "会话 sharing has already been configured"
+  },
+  "sessionSharingSection.baseUrl": {
+    "defaultMessage": "基础 URL"
+  },
+  "sessionSharingSection.connectionFailed": {
+    "defaultMessage": "连接失败。"
+  },
+  "sessionSharingSection.connectionSuccess": {
+    "defaultMessage": "连接成功！"
+  },
+  "sessionSharingSection.connectionTimedOut": {
+    "defaultMessage": "连接超时。服务器可能响应较慢或无法访问。"
+  },
+  "sessionSharingSection.descriptionConfigured": {
+    "defaultMessage": "会话共享已配置，但仍完全由你主动选择。只有在你明确点击分享按钮时，会话才会被共享。"
+  },
+  "sessionSharingSection.descriptionDefault": {
+    "defaultMessage": "你可以启用会话共享，与他人分享你的会话。"
+  },
+  "sessionSharingSection.enableSharing": {
+    "defaultMessage": "启用会话共享"
+  },
+  "sessionSharingSection.invalidUrl": {
+    "defaultMessage": "URL 格式无效。请输入有效的 URL（例如 https://example.com/api）。"
+  },
+  "sessionSharingSection.serverError": {
+    "defaultMessage": "服务器错误：HTTP {status}。服务器可能未正确配置。"
+  },
+  "sessionSharingSection.testConnection": {
+    "defaultMessage": "测试连接"
+  },
+  "sessionSharingSection.testing": {
+    "defaultMessage": "测试中..."
+  },
+  "sessionSharingSection.testingConnection": {
+    "defaultMessage": "正在测试连接..."
+  },
+  "sessionSharingSection.title": {
+    "defaultMessage": "会话共享"
+  },
+  "sessionSharingSection.unknownError": {
+    "defaultMessage": "发生未知错误。"
+  },
+  "sessionSharingSection.unreachableServer": {
+    "defaultMessage": "无法连接到服务器。请检查 URL 和网络连接。"
+  },
+  "sessionSharingSection.urlPlaceholder": {
+    "defaultMessage": "https://example.com/api"
+  },
+  "sessionViewComponents.empty.description": {
+    "defaultMessage": "This session doesn't contain any messages"
+  },
+  "sessionViewComponents.empty.title": {
+    "defaultMessage": "否 messages found"
+  },
+  "sessionViewComponents.error.loading": {
+    "defaultMessage": "错误 Loading 会话 Details"
+  },
+  "sessionViewComponents.error.tryAgain": {
+    "defaultMessage": "Try Again"
+  },
+  "sessionViewComponents.role.assistant": {
+    "defaultMessage": "Goose"
+  },
+  "sessionViewComponents.role.user": {
+    "defaultMessage": "You"
+  },
+  "sessions.action.delete": {
+    "defaultMessage": "删除 session"
+  },
+  "sessions.action.duplicate": {
+    "defaultMessage": "Duplicate session"
+  },
+  "sessions.action.editName": {
+    "defaultMessage": "编辑 session name"
+  },
+  "sessions.action.export": {
+    "defaultMessage": "导出 session"
+  },
+  "sessions.action.openNewWindow": {
+    "defaultMessage": "打开 in new window"
+  },
+  "sessions.cancel": {
+    "defaultMessage": "取消"
+  },
+  "sessions.chatHistory": {
+    "defaultMessage": "聊天 history"
+  },
+  "sessions.chatHistoryDesc": {
+    "defaultMessage": "查看 and search your past conversations with Goose. {shortcut} to search."
+  },
+  "sessions.delete.message": {
+    "defaultMessage": "Are you sure you want to delete the session \"{name}\"? This action cannot be undone."
+  },
+  "sessions.delete.title": {
+    "defaultMessage": "删除 会话"
+  },
+  "sessions.edit.placeholder": {
+    "defaultMessage": "Enter session description"
+  },
+  "sessions.edit.title": {
+    "defaultMessage": "编辑 会话 Description"
+  },
+  "sessions.empty.description": {
+    "defaultMessage": "Your chat history will appear here"
+  },
+  "sessions.empty.title": {
+    "defaultMessage": "否 chat sessions found"
+  },
+  "sessions.error.loading": {
+    "defaultMessage": "错误 加载中 会话s"
+  },
+  "sessions.error.tryAgain": {
+    "defaultMessage": "Try Again"
+  },
+  "sessions.extensions": {
+    "defaultMessage": "扩展s:"
+  },
+  "sessions.import": {
+    "defaultMessage": "导入 会话"
+  },
+  "sessions.loadingMore": {
+    "defaultMessage": "加载中 more sessions..."
+  },
+  "sessions.save": {
+    "defaultMessage": "保存"
+  },
+  "sessions.saving": {
+    "defaultMessage": "Saving..."
+  },
+  "sessions.search.noResults": {
+    "defaultMessage": "No matching sessions found"
+  },
+  "sessions.search.noResultsDesc": {
+    "defaultMessage": "Try adjusting your search terms"
+  },
+  "sessions.searchPlaceholder": {
+    "defaultMessage": "搜索 history..."
+  },
+  "sessions.toast.deleteFailed": {
+    "defaultMessage": "失败 to delete session \"{name}\": {error}"
+  },
+  "sessions.toast.deleted": {
+    "defaultMessage": "会话 deleted successfully"
+  },
+  "sessions.toast.duplicateFailed": {
+    "defaultMessage": "失败 to duplicate session: {error}"
+  },
+  "sessions.toast.duplicated": {
+    "defaultMessage": "会话 \"{name}\" duplicated successfully"
+  },
+  "sessions.toast.exported": {
+    "defaultMessage": "会话 exported successfully"
+  },
+  "sessions.toast.importFailed": {
+    "defaultMessage": "失败 to import session: {error}"
+  },
+  "sessions.toast.imported": {
+    "defaultMessage": "会话 imported successfully"
+  },
+  "sessions.toast.updateFailed": {
+    "defaultMessage": "失败 to update session description: {error}"
+  },
+  "sessions.toast.updated": {
+    "defaultMessage": "会话 description updated successfully"
+  },
+  "sessionsInsights.failedToLoad": {
+    "defaultMessage": "失败 to load insights"
+  },
+  "sessionsInsights.noRecentChats": {
+    "defaultMessage": "No recent chat sessions found."
+  },
+  "sessionsInsights.recentChats": {
+    "defaultMessage": "Recent chats"
+  },
+  "sessionsInsights.seeAll": {
+    "defaultMessage": "See all"
+  },
+  "sessionsInsights.totalSessions": {
+    "defaultMessage": "Total sessions"
+  },
+  "sessionsInsights.totalTokens": {
+    "defaultMessage": "Total tokens"
+  },
+  "sessionsList.showAll": {
+    "defaultMessage": "显示全部"
+  },
+  "sessionsList.startNewChat": {
+    "defaultMessage": "开始新聊天"
+  },
+  "sessionsList.untitledSession": {
+    "defaultMessage": "未命名会话"
+  },
+  "sessionsView.error.failedToLoad": {
+    "defaultMessage": "失败 to load session details. Please try again later."
+  },
+  "sessionsView.loading": {
+    "defaultMessage": "加载中..."
+  },
+  "settings.appearance.description": {
+    "defaultMessage": "配置 how goose appears on your system"
+  },
+  "settings.appearance.title": {
+    "defaultMessage": "外观"
+  },
+  "settings.close": {
+    "defaultMessage": "关闭"
+  },
+  "settings.costTracking.description": {
+    "defaultMessage": "显示模型价格和使用成本"
+  },
+  "settings.costTracking.title": {
+    "defaultMessage": "成本跟踪"
+  },
+  "settings.dockIcon.description": {
+    "defaultMessage": "在程序坞中显示 Goose"
+  },
+  "settings.dockIcon.title": {
+    "defaultMessage": "程序坞图标"
+  },
+  "settings.help.description": {
+    "defaultMessage": "通过报告问题或请求新功能来帮助我们改进 Goose"
+  },
+  "settings.help.reportBug": {
+    "defaultMessage": "Report a 问题"
+  },
+  "settings.help.requestFeature": {
+    "defaultMessage": "请求新功能"
+  },
+  "settings.help.title": {
+    "defaultMessage": "帮助与反馈"
+  },
+  "settings.menuBarIcon.description": {
+    "defaultMessage": "在菜单栏中显示 Goose"
+  },
+  "settings.menuBarIcon.title": {
+    "defaultMessage": "菜单栏图标"
+  },
+  "settings.navigation.customize": {
+    "defaultMessage": "自定义项目"
+  },
+  "settings.navigation.description": {
+    "defaultMessage": "自定义导航布局和行为"
+  },
+  "settings.navigation.mode": {
+    "defaultMessage": "模式"
+  },
+  "settings.navigation.position": {
+    "defaultMessage": "位置"
+  },
+  "settings.navigation.style": {
+    "defaultMessage": "样式"
+  },
+  "settings.navigation.title": {
+    "defaultMessage": "导航"
+  },
+  "settings.notifications.configGuide": {
+    "defaultMessage": "配置 guide"
+  },
+  "settings.notifications.description": {
+    "defaultMessage": "通知由你的操作系统管理，参见 {link}"
+  },
+  "settings.notifications.modal.macInstructions": {
+    "defaultMessage": "在 macOS 上启用通知："
+  },
+  "settings.notifications.modal.macStep1": {
+    "defaultMessage": "打开 System Preferences"
+  },
+  "settings.notifications.modal.macStep2": {
+    "defaultMessage": "Click on 否tifications"
+  },
+  "settings.notifications.modal.macStep3": {
+    "defaultMessage": "在应用列表中找到并选择 Goose"
+  },
+  "settings.notifications.modal.macStep4": {
+    "defaultMessage": "启用通知，并按需调整设置"
+  },
+  "settings.notifications.modal.title": {
+    "defaultMessage": "如何启用通知"
+  },
+  "settings.notifications.modal.winInstructions": {
+    "defaultMessage": "在 Windows 上启用通知："
+  },
+  "settings.notifications.modal.winStep1": {
+    "defaultMessage": "打开 设置"
+  },
+  "settings.notifications.modal.winStep2": {
+    "defaultMessage": "前往“系统”>“通知”"
+  },
+  "settings.notifications.modal.winStep3": {
+    "defaultMessage": "在应用列表中找到并选择 Goose"
+  },
+  "settings.notifications.modal.winStep4": {
+    "defaultMessage": "切换 notifications on and adjust settings as desired"
+  },
+  "settings.notifications.openSettings": {
+    "defaultMessage": "打开 设置"
+  },
+  "settings.notifications.task.description": {
+    "defaultMessage": "当 Goose 在后台窗口中完成任务时发送通知"
+  },
+  "settings.notifications.task.title": {
+    "defaultMessage": "任务完成通知"
+  },
+  "settings.notifications.title": {
+    "defaultMessage": "否tifications"
+  },
+  "settings.preventSleep.description": {
+    "defaultMessage": "当 Goose 正在运行任务时保持电脑唤醒（屏幕仍可锁定）"
+  },
+  "settings.preventSleep.title": {
+    "defaultMessage": "防止休眠"
+  },
+  "settings.theme.description": {
+    "defaultMessage": "自定义 Goose 的外观和感觉"
+  },
+  "settings.theme.title": {
+    "defaultMessage": "主题"
+  },
+  "settings.updates.description": {
+    "defaultMessage": "Check for and 安装 updates to keep goose running at its best"
+  },
+  "settings.updates.title": {
+    "defaultMessage": "更新s"
+  },
+  "settings.version.title": {
+    "defaultMessage": "版本"
+  },
+  "settingsView.tabApp": {
+    "defaultMessage": "应用"
+  },
+  "settingsView.tabChat": {
+    "defaultMessage": "聊天"
+  },
+  "settingsView.tabKeyboard": {
+    "defaultMessage": "快捷键"
+  },
+  "settingsView.tabLocalInference": {
+    "defaultMessage": "本地推理"
+  },
+  "settingsView.tabModels": {
+    "defaultMessage": "模型"
+  },
+  "settingsView.tabPrompts": {
+    "defaultMessage": "提示词"
+  },
+  "settingsView.tabSession": {
+    "defaultMessage": "会话"
+  },
+  "settingsView.title": {
+    "defaultMessage": "设置"
+  },
+  "sharedSession.loading": {
+    "defaultMessage": "Loading session details..."
+  },
+  "sharedSession.title": {
+    "defaultMessage": "Shared 会话"
+  },
+  "sheet.close": {
+    "defaultMessage": "关闭"
+  },
+  "shortcutRecorder.cancel": {
+    "defaultMessage": "取消"
+  },
+  "shortcutRecorder.clickToRecord": {
+    "defaultMessage": "Click to record..."
+  },
+  "shortcutRecorder.conflictWarning": {
+    "defaultMessage": "This shortcut is already used by {label}. Saving will reassign it to this action."
+  },
+  "shortcutRecorder.pressShortcut": {
+    "defaultMessage": "Press shortcut..."
+  },
+  "shortcutRecorder.save": {
+    "defaultMessage": "保存"
+  },
+  "skillsView.addSkill": {
+    "defaultMessage": "Add Skill"
+  },
+  "skillsView.adjustSearchTerms": {
+    "defaultMessage": "Try adjusting your search terms"
+  },
+  "skillsView.comingSoon": {
+    "defaultMessage": "Coming soon"
+  },
+  "skillsView.errorLoadingSkills": {
+    "defaultMessage": "错误 加载中 Skills"
+  },
+  "skillsView.noMatchingSkills": {
+    "defaultMessage": "否 matching skills found"
+  },
+  "skillsView.noSkillsDescription": {
+    "defaultMessage": "Skills are loaded from SKILL.md files in ~/.config/agents/skills/, .goose/skills/, or other supported directories."
+  },
+  "skillsView.noSkillsInstalled": {
+    "defaultMessage": "否 skills 已安装"
+  },
+  "skillsView.searchSkillsPlaceholder": {
+    "defaultMessage": "搜索 skills..."
+  },
+  "skillsView.skillsDescription": {
+    "defaultMessage": "查看 已安装 skills that extend Goose capabilities. {shortcut} to search."
+  },
+  "skillsView.skillsTitle": {
+    "defaultMessage": "Skills"
+  },
+  "skillsView.tryAgain": {
+    "defaultMessage": "Try Again"
+  },
+  "spellcheckToggle.description": {
+    "defaultMessage": "Check spelling in the chat input. Requires restart to take effect."
+  },
+  "spellcheckToggle.title": {
+    "defaultMessage": "启用 Spellcheck"
+  },
+  "standaloneAppView.failedToLoad": {
+    "defaultMessage": "失败 to Load App"
+  },
+  "standaloneAppView.initializing": {
+    "defaultMessage": "Initializing app..."
+  },
+  "standaloneAppView.missingParams": {
+    "defaultMessage": "Missing 必填 parameters"
+  },
+  "stringUtils.configuredProvider": {
+    "defaultMessage": "{name} provider is configured"
+  },
+  "stringUtils.ollamaApp": {
+    "defaultMessage": "Ollama app"
+  },
+  "stringUtils.ollamaNotConfiguredPrefix": {
+    "defaultMessage": "To use, either the"
+  },
+  "stringUtils.ollamaNotConfiguredSuffix": {
+    "defaultMessage": "must be 已安装 on your machine and open, or you must enter a value for OLLAMA_HOST."
+  },
+  "subRecipeEditor.addExisting": {
+    "defaultMessage": "Add Existing"
+  },
+  "subRecipeEditor.createNew": {
+    "defaultMessage": "创建 New Subrecipe"
+  },
+  "subRecipeEditor.deleteSubrecipe": {
+    "defaultMessage": "删除 subrecipe {name}"
+  },
+  "subRecipeEditor.description": {
+    "defaultMessage": "Subrecipes are recipes that can be called as tools during execution. They enable multi-step workflows and reusable components."
+  },
+  "subRecipeEditor.duplicateName": {
+    "defaultMessage": "Duplicate 名称"
+  },
+  "subRecipeEditor.duplicateNameMsg": {
+    "defaultMessage": "A subrecipe named \"{name}\" already exists. Please use a unique name."
+  },
+  "subRecipeEditor.editSubrecipe": {
+    "defaultMessage": "编辑 subrecipe {name}"
+  },
+  "subRecipeEditor.label": {
+    "defaultMessage": "Subrecipes"
+  },
+  "subRecipeEditor.preconfiguredValues": {
+    "defaultMessage": "Pre-configured values:"
+  },
+  "subRecipeEditor.sequential": {
+    "defaultMessage": "Sequential"
+  },
+  "subRecipeModal.addTitle": {
+    "defaultMessage": "添加子配方"
+  },
+  "subRecipeModal.apply": {
+    "defaultMessage": "应用"
+  },
+  "subRecipeModal.browse": {
+    "defaultMessage": "浏览"
+  },
+  "subRecipeModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "subRecipeModal.closeModal": {
+    "defaultMessage": "关闭子配方弹窗"
+  },
+  "subRecipeModal.configureTitle": {
+    "defaultMessage": "配置子配方"
+  },
+  "subRecipeModal.descriptionLabel": {
+    "defaultMessage": "描述"
+  },
+  "subRecipeModal.descriptionPlaceholder": {
+    "defaultMessage": "可选：简要描述此子配方的用途..."
+  },
+  "subRecipeModal.invalidFile": {
+    "defaultMessage": "无效文件"
+  },
+  "subRecipeModal.invalidFileMsg": {
+    "defaultMessage": "请选择 YAML 文件（.yaml 或 .yml）。"
+  },
+  "subRecipeModal.nameHint": {
+    "defaultMessage": "用于生成工具名称的唯一标识符"
+  },
+  "subRecipeModal.nameLabel": {
+    "defaultMessage": "名称"
+  },
+  "subRecipeModal.namePlaceholder": {
+    "defaultMessage": "例如：security_scan"
+  },
+  "subRecipeModal.pathHint": {
+    "defaultMessage": "浏览已有配方文件，或手动输入路径"
+  },
+  "subRecipeModal.pathLabel": {
+    "defaultMessage": "路径"
+  },
+  "subRecipeModal.pathPlaceholder": {
+    "defaultMessage": "例如：./subrecipes/security-analysis.yaml"
+  },
+  "subRecipeModal.preconfiguredValues": {
+    "defaultMessage": "预配置值"
+  },
+  "subRecipeModal.preconfiguredValuesHint": {
+    "defaultMessage": "可选：始终传递给子配方的参数值"
+  },
+  "subRecipeModal.sequentialHint": {
+    "defaultMessage": "（强制多个子配方实例按顺序执行）"
+  },
+  "subRecipeModal.sequentialLabel": {
+    "defaultMessage": "重复时顺序执行"
+  },
+  "subRecipeModal.subtitle": {
+    "defaultMessage": "配置可在配方执行期间作为工具调用的子配方"
+  },
+  "switchModelModal.backToModelList": {
+    "defaultMessage": "返回模型列表"
+  },
+  "switchModelModal.cancel": {
+    "defaultMessage": "取消"
+  },
+  "switchModelModal.checkProviderConfig": {
+    "defaultMessage": "请在 设置 → 提供商 中检查你的提供商配置"
+  },
+  "switchModelModal.chooseModel": {
+    "defaultMessage": "选择一个模型："
+  },
+  "switchModelModal.claudeAdaptive": {
+    "defaultMessage": "自适应 - Claude 自行决定是否思考以及思考深度"
+  },
+  "switchModelModal.claudeDisabled": {
+    "defaultMessage": "已关闭 - 不使用扩展思考"
+  },
+  "switchModelModal.claudeEffortHigh": {
+    "defaultMessage": "高 - 深度推理（默认）"
+  },
+  "switchModelModal.claudeEffortLow": {
+    "defaultMessage": "低 - 最少思考，响应最快"
+  },
+  "switchModelModal.claudeEffortMax": {
+    "defaultMessage": "最高 - 不限制思考深度"
+  },
+  "switchModelModal.claudeEffortMedium": {
+    "defaultMessage": "中 - 适度思考"
+  },
+  "switchModelModal.claudeEnabled": {
+    "defaultMessage": "已启用 - 使用固定 token 预算进行思考"
+  },
+  "switchModelModal.couldNotContactProvider": {
+    "defaultMessage": "无法联系提供商"
+  },
+  "switchModelModal.customModelName": {
+    "defaultMessage": "自定义模型名称"
+  },
+  "switchModelModal.description": {
+    "defaultMessage": "选择要用于对话的提供商和模型。"
+  },
+  "switchModelModal.enterModelNotListed": {
+    "defaultMessage": "输入未列出的模型..."
+  },
+  "switchModelModal.extendedThinking": {
+    "defaultMessage": "扩展思考"
+  },
+  "switchModelModal.geminiOnly": {
+    "defaultMessage": "（仅 Gemini 3 模型）"
+  },
+  "switchModelModal.goToSettings": {
+    "defaultMessage": "前往设置"
+  },
+  "switchModelModal.loadingModels": {
+    "defaultMessage": "正在加载模型…"
+  },
+  "switchModelModal.localModelsDescription": {
+    "defaultMessage": "要使用本地推理，你需要先将模型下载到计算机。前往 设置 → 模型 管理本地模型。"
+  },
+  "switchModelModal.localModelsTitle": {
+    "defaultMessage": "需要先下载本地模型"
+  },
+  "switchModelModal.providerPlaceholder": {
+    "defaultMessage": "选择提供商，输入可搜索"
+  },
+  "switchModelModal.quickStartGuide": {
+    "defaultMessage": "快速入门指南"
+  },
+  "switchModelModal.recommended": {
+    "defaultMessage": "推荐"
+  },
+  "switchModelModal.selectEffortLevel": {
+    "defaultMessage": "选择思考强度"
+  },
+  "switchModelModal.selectModel": {
+    "defaultMessage": "请选择一个模型"
+  },
+  "switchModelModal.selectModelButton": {
+    "defaultMessage": "选择模型"
+  },
+  "switchModelModal.selectModelPlaceholder": {
+    "defaultMessage": "选择模型，输入可搜索"
+  },
+  "switchModelModal.selectOrEnterModel": {
+    "defaultMessage": "请选择或输入一个模型"
+  },
+  "switchModelModal.selectProvider": {
+    "defaultMessage": "请选择一个提供商"
+  },
+  "switchModelModal.selectThinkingLevel": {
+    "defaultMessage": "选择思考级别"
+  },
+  "switchModelModal.selectThinkingMode": {
+    "defaultMessage": "选择思考模式"
+  },
+  "switchModelModal.thinkingBudget": {
+    "defaultMessage": "思考预算（token）"
+  },
+  "switchModelModal.thinkingEffort": {
+    "defaultMessage": "思考强度"
+  },
+  "switchModelModal.thinkingLevel": {
+    "defaultMessage": "思考级别"
+  },
+  "switchModelModal.thinkingLevelHigh": {
+    "defaultMessage": "高 - 更深层推理，延迟更高"
+  },
+  "switchModelModal.thinkingLevelLow": {
+    "defaultMessage": "低 - 延迟更低，轻量推理"
+  },
+  "switchModelModal.title": {
+    "defaultMessage": "切换模型"
+  },
+  "switchModelModal.typeModelName": {
+    "defaultMessage": "在此输入模型名称"
+  },
+  "switchModelModal.useOtherProvider": {
+    "defaultMessage": "使用其他提供商"
+  },
+  "telemetryConsentPrompt.description": {
+    "defaultMessage": "Would you like to share anonymous usage data to help improve goose? We never collect your conversations, code, or personal data."
+  },
+  "telemetryConsentPrompt.heading": {
+    "defaultMessage": "Help improve goose"
+  },
+  "telemetryConsentPrompt.learnMore": {
+    "defaultMessage": "Learn more"
+  },
+  "telemetryConsentPrompt.optIn": {
+    "defaultMessage": "Yes, share anonymous usage data"
+  },
+  "telemetryConsentPrompt.optOut": {
+    "defaultMessage": "否 thanks"
+  },
+  "telemetrySettings.configErrorTitle": {
+    "defaultMessage": "配置 错误"
+  },
+  "telemetrySettings.description": {
+    "defaultMessage": "Control how your data is used"
+  },
+  "telemetrySettings.learnMore": {
+    "defaultMessage": "Learn more"
+  },
+  "telemetrySettings.loadError": {
+    "defaultMessage": "失败 to load telemetry settings."
+  },
+  "telemetrySettings.title": {
+    "defaultMessage": "Privacy"
+  },
+  "telemetrySettings.toggleDescription": {
+    "defaultMessage": "Help improve goose by sharing anonymous usage statistics."
+  },
+  "telemetrySettings.toggleLabel": {
+    "defaultMessage": "Anonymous usage data"
+  },
+  "telemetrySettings.updateError": {
+    "defaultMessage": "失败 to update telemetry settings."
+  },
+  "themeSelector.dark": {
+    "defaultMessage": "Dark"
+  },
+  "themeSelector.light": {
+    "defaultMessage": "Light"
+  },
+  "themeSelector.system": {
+    "defaultMessage": "System"
+  },
+  "themeSelector.theme": {
+    "defaultMessage": "Theme"
+  },
+  "toolApprovalButtons.allowOnce": {
+    "defaultMessage": "Allow Once"
+  },
+  "toolApprovalButtons.allowedOnce": {
+    "defaultMessage": "Allowed once"
+  },
+  "toolApprovalButtons.alwaysAllow": {
+    "defaultMessage": "Always Allow"
+  },
+  "toolApprovalButtons.alwaysAllowed": {
+    "defaultMessage": "Always allowed"
+  },
+  "toolApprovalButtons.cancelled": {
+    "defaultMessage": "取消led"
+  },
+  "toolApprovalButtons.denied": {
+    "defaultMessage": "Denied"
+  },
+  "toolApprovalButtons.deniedOnce": {
+    "defaultMessage": "Denied once"
+  },
+  "toolApprovalButtons.deny": {
+    "defaultMessage": "Deny"
+  },
+  "toolCallStatusIndicator.toolStatus": {
+    "defaultMessage": "Tool status: {status}"
+  },
+  "toolCallWithResponse.activityCount": {
+    "defaultMessage": "Activity ({count})"
+  },
+  "toolCallWithResponse.code": {
+    "defaultMessage": "Code"
+  },
+  "toolCallWithResponse.loadingSpinner": {
+    "defaultMessage": "加载中 spinner"
+  },
+  "toolCallWithResponse.logs": {
+    "defaultMessage": "Logs"
+  },
+  "toolCallWithResponse.mcpUiExperimental": {
+    "defaultMessage": "MCP UI is experimental and may change at any time."
+  },
+  "toolCallWithResponse.output": {
+    "defaultMessage": "Output"
+  },
+  "toolCallWithResponse.toolDetails": {
+    "defaultMessage": "Tool Details"
+  },
+  "toolCallWithResponse.toolResultAlt": {
+    "defaultMessage": "Tool result"
+  },
+  "toolCallWithResponse.viewSubagentSession": {
+    "defaultMessage": "查看 subagent session"
+  },
+  "toolConfirmation.allowToolCall": {
+    "defaultMessage": "Do you allow this tool call?"
+  },
+  "toolConfirmation.gooseWouldLikeToCall": {
+    "defaultMessage": "Goose would like to call the above tool. Allow?"
+  },
+  "tunnelSection.appStoreQrInstructions": {
+    "defaultMessage": "Scan this QR code with your iPhone camera to 安装 the goose mobile app from the App Store"
+  },
+  "tunnelSection.close": {
+    "defaultMessage": "关闭"
+  },
+  "tunnelSection.connectionDetails": {
+    "defaultMessage": "连接详情"
+  },
+  "tunnelSection.downloadIosApp": {
+    "defaultMessage": "下载 Goose iOS 应用"
+  },
+  "tunnelSection.failedToLoadStatus": {
+    "defaultMessage": "失败 to load tunnel status"
+  },
+  "tunnelSection.failedToStartTunnel": {
+    "defaultMessage": "失败 to start tunnel"
+  },
+  "tunnelSection.failedToStopTunnel": {
+    "defaultMessage": "失败 to stop tunnel"
+  },
+  "tunnelSection.getIosApp": {
+    "defaultMessage": "获取 iOS 应用"
+  },
+  "tunnelSection.mobileApp": {
+    "defaultMessage": "移动应用"
+  },
+  "tunnelSection.mobileAppConnection": {
+    "defaultMessage": "移动应用连接"
+  },
+  "tunnelSection.openInAppStore": {
+    "defaultMessage": "打开 in App Store"
+  },
+  "tunnelSection.or": {
+    "defaultMessage": "或"
+  },
+  "tunnelSection.previewDescription": {
+    "defaultMessage": "通过安全隧道，让移动设备远程访问 Goose。"
+  },
+  "tunnelSection.previewFeature": {
+    "defaultMessage": "预览功能："
+  },
+  "tunnelSection.qrCodeInstructions": {
+    "defaultMessage": "使用 Goose 移动应用扫描此二维码。请勿与他人分享此二维码，因为它仅供你个人访问。"
+  },
+  "tunnelSection.retry": {
+    "defaultMessage": "重试"
+  },
+  "tunnelSection.scanQrCode": {
+    "defaultMessage": "扫描二维码"
+  },
+  "tunnelSection.secretKey": {
+    "defaultMessage": "密钥"
+  },
+  "tunnelSection.showQrCode": {
+    "defaultMessage": "显示二维码"
+  },
+  "tunnelSection.startTunnel": {
+    "defaultMessage": "启动隧道"
+  },
+  "tunnelSection.starting": {
+    "defaultMessage": "启动中..."
+  },
+  "tunnelSection.statusDisabled": {
+    "defaultMessage": "隧道已禁用"
+  },
+  "tunnelSection.statusError": {
+    "defaultMessage": "隧道发生错误"
+  },
+  "tunnelSection.statusIdle": {
+    "defaultMessage": "隧道未运行"
+  },
+  "tunnelSection.statusRunning": {
+    "defaultMessage": "隧道已激活"
+  },
+  "tunnelSection.statusStarting": {
+    "defaultMessage": "正在启动隧道..."
+  },
+  "tunnelSection.stopTunnel": {
+    "defaultMessage": "停止 Tunnel"
+  },
+  "tunnelSection.tunnelStatus": {
+    "defaultMessage": "隧道状态"
+  },
+  "tunnelSection.tunnelUrl": {
+    "defaultMessage": "隧道 URL"
+  },
+  "tunnelSection.url": {
+    "defaultMessage": "URL："
+  },
+  "updateSection.autoDownload": {
+    "defaultMessage": "更新 will be downloaded automatically in the background."
+  },
+  "updateSection.autoInstallNote": {
+    "defaultMessage": "The update will be 已安装 automatically when you quit the app."
+  },
+  "updateSection.checkForUpdates": {
+    "defaultMessage": "检查更新"
+  },
+  "updateSection.checking": {
+    "defaultMessage": "Checking for updates..."
+  },
+  "updateSection.currentVersion": {
+    "defaultMessage": "Current version"
+  },
+  "updateSection.downloadReady": {
+    "defaultMessage": "更新 downloaded and ready to 安装!"
+  },
+  "updateSection.downloadingProgress": {
+    "defaultMessage": "Downloading update... {percent}%"
+  },
+  "updateSection.downloadingUpdate": {
+    "defaultMessage": "Downloading update..."
+  },
+  "updateSection.installAndRestart": {
+    "defaultMessage": "安装 & Restart"
+  },
+  "updateSection.installNowHint": {
+    "defaultMessage": "Or click \"安装 & Restart\" to update now."
+  },
+  "updateSection.latestVersion": {
+    "defaultMessage": "You are running the latest version!"
+  },
+  "updateSection.loading": {
+    "defaultMessage": "加载中..."
+  },
+  "updateSection.manualInstallNote": {
+    "defaultMessage": "After download, you'll need to manually 安装 the update."
+  },
+  "updateSection.manualInstallRequired": {
+    "defaultMessage": "Manual installation 必填 for this update method."
+  },
+  "updateSection.readyInstallAuto": {
+    "defaultMessage": "✓ 更新 is ready! It will be 已安装 when you quit Goose."
+  },
+  "updateSection.readyInstallManual": {
+    "defaultMessage": "✓ 更新 is ready! Click \"安装 & Restart\" for installation instructions."
+  },
+  "updateSection.upToDate": {
+    "defaultMessage": "(up to date)"
+  },
+  "updateSection.updateAvailable": {
+    "defaultMessage": "更新 available!"
+  },
+  "updateSection.versionAvailable": {
+    "defaultMessage": "→ {version} available"
+  },
+  "updateSection.versionIsAvailable": {
+    "defaultMessage": "Version {version} is available"
+  },
+  "userMessage.cancel": {
+    "defaultMessage": "取消"
+  },
+  "userMessage.cancelAriaLabel": {
+    "defaultMessage": "取消 editing"
+  },
+  "userMessage.editAriaLabel": {
+    "defaultMessage": "编辑 message content"
+  },
+  "userMessage.editButton": {
+    "defaultMessage": "编辑"
+  },
+  "userMessage.editInPlace": {
+    "defaultMessage": "编辑 in Place"
+  },
+  "userMessage.editInPlaceAriaLabel": {
+    "defaultMessage": "编辑 message in place"
+  },
+  "userMessage.editInPlaceDescription": {
+    "defaultMessage": "<b>编辑 in Place</b> updates this session • <b>Fork 会话</b> creates a new session"
+  },
+  "userMessage.editInPlaceTitle": {
+    "defaultMessage": "更新 the message in this session"
+  },
+  "userMessage.editMessageAriaLabel": {
+    "defaultMessage": "编辑 message: {preview}"
+  },
+  "userMessage.editMessageTitle": {
+    "defaultMessage": "编辑 message"
+  },
+  "userMessage.editPlaceholder": {
+    "defaultMessage": "编辑消息..."
+  },
+  "userMessage.emptyError": {
+    "defaultMessage": "消息不能为空"
+  },
+  "userMessage.forkSession": {
+    "defaultMessage": "分叉会话"
+  },
+  "userMessage.forkSessionAriaLabel": {
+    "defaultMessage": "分叉会话"
+  },
+  "userMessage.forkSessionTitle": {
+    "defaultMessage": "从这里创建分叉会话"
+  },
+  "navigation.home": {
+    "defaultMessage": "首页"
+  },
+  "navigation.chat": {
+    "defaultMessage": "聊天"
+  },
+  "navigation.recipes": {
+    "defaultMessage": "配方"
+  },
+  "navigation.skills": {
+    "defaultMessage": "技能"
+  },
+  "navigation.apps": {
+    "defaultMessage": "应用"
+  },
+  "navigation.scheduler": {
+    "defaultMessage": "调度器"
+  },
+  "navigation.extensions": {
+    "defaultMessage": "扩展"
+  },
+  "navigation.settings": {
+    "defaultMessage": "设置"
+  },
+  "settingsView.tabMesh": {
+    "defaultMessage": "Mesh"
+  },
+  "externalBackendSection.noteLabel": {
+    "defaultMessage": "注意："
+  }
+}
